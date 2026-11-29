@@ -38,7 +38,7 @@ window.PLAYER_MAT_CIVS.persas = {
   },
   unitReference: {
     units: [
-      {name:"Aldeano",force:0,range:0,move:1,forceUpgrade:1},
+      {name:"Aldeano",force:0,range:0,move:1, moveUpgrade:1,forceUpgrade:1},
       {name:"Milicia",force:2,range:0,move:1},
       {name:"Arquero",force:1,range:1,move:1},
       {name:"Piquero",force:1,range:0,move:1},
@@ -79,7 +79,7 @@ window.PLAYER_MAT_CIVS.persas = {
   nodes: [
     {age:"dark",building:"tc",type:"civil",title:"Aldeano",cost:{food:1}},
     {age:"dark",building:"mill",type:"building",title:"Granja",cost:{wood:2},text:"Produce 2 Comidas."},
-    {age:"dark",building:"mill",type:"tech",title:"Carretilla",cost:{wood:1,gold:1},text:"Los Aldeanos pueden transportar recursos al MOVER."},
+    {age:"dark",building:"mill",type:"tech",title:"Carretilla",cost:{wood:1,gold:1},text:"Los Aldeanos obtienen +1 Movimiento."},
     {age:"dark",building:"port",type:"civil",title:"Pesquero",cost:{wood:2}},
     {age:"dark",building:"port",type:"civil",title:"Barco de Transporte",stats:{move:2},cost:{wood:3},text:"Unidad capaz de transportar hasta 6 unidades."},
     {age:"dark",building:"barracks",type:"unit",title:"Milicia",cost:{food:1,gold:1}},
