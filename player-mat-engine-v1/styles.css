@@ -1843,3 +1843,51 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
 /* Movimientos disponibles por edad: mismo icono de botita usado en las unidades. */
 .age-movement-count{position:absolute;z-index:5;right:5px;top:19px;display:flex;align-items:center;gap:1px;pointer-events:none}
 .age-boot{display:block;font-size:11px;line-height:1;filter:grayscale(1) brightness(0) invert(1) drop-shadow(0 1px 1px #000)}
+
+
+/* Acciones individuales con dimensiones uniformes.
+   Modificar Terreno ocupa tres unidades, una por cada opción. */
+.sidebar{
+  grid-template-rows:
+    .95cm
+    minmax(0,1.781cm)
+    minmax(0,3.903cm)
+    minmax(0,6.025cm)
+    minmax(0,2.842cm);
+}
+.sidebar .action-head{
+  flex:0 0 .72cm;
+  height:.72cm;
+}
+.sidebar .action-row,
+.sidebar .action.mil .action-row,
+.sidebar .action.tech .action-row:nth-child(3){
+  grid-template-columns:82px minmax(0,1fr);
+  column-gap:6px;
+}
+.sidebar .action.econ .action-body{
+  display:grid;
+  grid-template-rows:repeat(3,minmax(0,1fr));
+}
+.sidebar .action.move .action-body{
+  display:grid;
+  grid-template-rows:minmax(0,1fr);
+}
+.sidebar .action.tech .action-body{
+  display:grid;
+  grid-template-rows:minmax(0,1fr) minmax(0,1fr) minmax(0,3fr);
+  gap:0;
+}
+.sidebar .action.mil .action-body{
+  display:grid;
+  grid-template-rows:repeat(2,minmax(0,1fr));
+}
+.sidebar .action.tech .terrain-list{
+  display:grid;
+  grid-template-rows:repeat(3,minmax(0,1fr));
+  gap:0;
+}
+.sidebar .action.tech .terrain-item{
+  min-height:0;
+  padding:2px 6px;
+}
