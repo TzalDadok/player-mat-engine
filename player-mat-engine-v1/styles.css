@@ -1910,3 +1910,34 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
   grid-template-columns:82px minmax(0,1fr);
   column-gap:6px;
 }
+
+
+/* Límites por edad para Comerciar y Entrenar militar. */
+.age-action-counts{
+  position:absolute;
+  z-index:5;
+  top:37px;
+  right:5px;
+  display:flex;
+  align-items:center;
+  gap:4px;
+  pointer-events:none;
+}
+.age-action-count{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:2px;
+  min-width:22px;
+  padding:1px 3px;
+  border:1px solid #d3ad58;
+  border-radius:3px;
+  background:#06192ad9;
+  color:#fff;
+  font-family:Arial,sans-serif;
+  font-size:9px;
+  line-height:1;
+  text-shadow:0 1px 1px #000;
+}
+.age-action-count b{font-size:10px;font-weight:700}
+.age-action-count strong{font-size:9px;font-weight:800}
