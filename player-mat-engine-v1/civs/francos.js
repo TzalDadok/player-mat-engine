@@ -38,7 +38,7 @@ window.PLAYER_MAT_CIVS.francos = {
   },
   unitReference: {
     units: [
-      {name:"Aldeano", force:0, range:0, move:1},
+      {name:"Aldeano", force:0, range:0, move:1, moveUpgrade:1},
       {name:"Milicia", force:2, range:0, move:1, forceUpgrade:1},
       {name:"Arquero", force:1, range:1, move:1},
       {name:"Piquero", force:1, range:0, move:1},
@@ -90,7 +90,7 @@ window.PLAYER_MAT_CIVS.francos = {
     {age:"dark", building:"barracks", type:"tech", title:"Hombre de Armas", cost:{food:2,gold:1}, text:"Tu milicia gana +1 de fuerza."},
     {age:"dark", building:"tower", type:"tech", title:"Vigía", cost:{wood:1,stone:1}, text:"La Torre aporta +1 Fuerza a las batallas en su propio hexágono."},
 
-    {age:"dark", building:"tc", type:"tech", title:"Carretilla", cost:{wood:1,gold:1}, text:"Los Aldeanos pueden transportar recursos al MOVER."},
+    {age:"dark", building:"tc", type:"tech", title:"Carretilla", cost:{wood:1,gold:1}, text:"Los Aldeanos obtienen +1 Movimiento."},
     {age:"dark", building:"tc", type:"tech", title:"Telar", cost:{food:1,wood:1}, text:"Tus aldeanos adquieren +1 Fuerza. Ahora pueden entrar a la batalla."},
     {age:"feudal", building:"tc", type:"tech", title:"Colonización", cost:{food:2,wood:2}, text:"Un Aldeano entrenado puede salir en un hexágono adyacente."},
     {age:"feudal", building:"tc", type:"tech", title:"Conscripción", cost:{food:2,gold:1}, text:"La primera Milicia entrenada cada turno cuesta 1 Comida menos."},
