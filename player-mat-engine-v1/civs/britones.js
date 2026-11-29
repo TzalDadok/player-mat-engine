@@ -38,7 +38,7 @@ window.PLAYER_MAT_CIVS.britanicos = {
   },
   unitReference: {
     units: [
-      {name:"Aldeano", force:0, range:0, move:1, forceUpgrade:1},
+      {name:"Aldeano", force:0, range:0, move:1, moveUpgrade:1, forceUpgrade:1},
       {name:"Milicia", force:2, range:0, move:1, forceUpgrade:1},
       {name:"Arquero", force:1, range:1, move:1},
       {name:"Escaramuzador", force:1, range:1, move:1},
@@ -92,7 +92,7 @@ window.PLAYER_MAT_CIVS.britanicos = {
     {age:"dark", building:"barracks", type:"tech", title:"Hombre de Armas", cost:{food:2,gold:1}, text:"Tu milicia gana +1 de fuerza."},
     {age:"dark", building:"tower", type:"tech", title:"Guarnición", cost:{food:2,wood:1}, text:"Las unidades de arquería pueden guarecerse en la Torre."},
 
-    {age:"dark", building:"tc", type:"tech", title:"Carretilla", cost:{wood:1,gold:1}, text:"Los Aldeanos pueden transportar recursos al MOVER."},
+    {age:"dark", building:"tc", type:"tech", title:"Carretilla", cost:{wood:1,gold:1}, text:"Los Aldeanos obtienen +1 Movimiento."},
     {age:"dark", building:"tc", type:"tech", title:"Telar", cost:{food:1,wood:1}, text:"Tus aldeanos adquieren +1 Fuerza. Ahora pueden entrar a la batalla."},
     {age:"feudal", building:"mill", type:"tech", title:"Pastoreo", cost:{food:1,wood:1}, text:"Al gastar Comida de un hexágono de Animales, obtenés 1 Comida adicional sin descontarla del alijo."},
     {age:"castles", building:"mill", type:"tech", title:"Ganadería Intensi.", cost:{food:3,wood:2,gold:2}, text:"Elegí un hexágono de Animales: sus recursos pasan a ser infinitos."},
