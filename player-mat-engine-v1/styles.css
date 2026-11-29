@@ -1948,3 +1948,13 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
   content:"⇄";
   font-size:15px;
 }
+
+
+/* Indicadores por edad: agrupar arriba a la derecha y mostrar las patitas en blanco. */
+.age-action-counts{
+  top:5px;
+  right:5px;
+}
+.age-action-count:first-child b{
+  filter:grayscale(1) brightness(0) invert(1);
+}
