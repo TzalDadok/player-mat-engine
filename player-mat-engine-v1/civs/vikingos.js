@@ -16,7 +16,7 @@ window.PLAYER_MAT_CIVS.vikingos = {
     economy: [
       ["Construir","Utiliza un aldeano para construir hasta 2 estructuras disponibles."],
       ["Entrenar","Entrena 1 unidad económica disponible."],
-      ["Comerciar","Intercambia recursos utilizando el mercado. Edad I = 1 rec. / Edad II = 2 rec. / Edad III = 3 rec. / Edad IV = 4 rec."]
+      ["Comerciar","Intercambia recursos utilizando el mercado."]
     ],
     technology: [
       ["Investigar","Investiga tecnologías disponibles."],
@@ -28,7 +28,7 @@ window.PLAYER_MAT_CIVS.vikingos = {
       ]}
     ],
     military: [
-      ["Entrenar","Entrena unidades militares disponibles. Edad I = 1 rec. / Edad II = 2 rec. / Edad III = 3 rec. / Edad IV = 4 rec."],
+      ["Entrenar","Entrena unidades militares disponibles."],
       {name:"Instruir",cost:{gold:1},text:"Obtén +1 poder de pelea."}
     ]
   },
