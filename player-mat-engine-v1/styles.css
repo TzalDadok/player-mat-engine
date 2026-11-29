@@ -1941,3 +1941,10 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
 }
 .age-action-count b{font-size:10px;font-weight:700}
 .age-action-count strong{font-size:9px;font-weight:800}
+
+
+/* Reemplaza los puntos de Comerciar por el icono ⇄ usado en las edades. */
+.action.econ .action-row:nth-child(3) b:before{
+  content:"⇄";
+  font-size:15px;
+}
