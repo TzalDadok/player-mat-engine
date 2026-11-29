@@ -14,10 +14,9 @@ window.PLAYER_MAT_CIVS.francos = {
   ],
   turn: {
     economy: [
-      ["Producir","Elegí hexagonos para producir."],
-      ["Construir","Utiliza un aldeano para construir estructuras disponibles."],
-      ["Entrenar","Entrena tantas unidades económicas disponibles como puedas pagar."],
-      ["Comerciar","Intercambia hasta 2 recursos utilizando el mercado."]
+      ["Construir","Utiliza un aldeano para construir hasta 2 estructuras disponibles."],
+      ["Entrenar","Entrena 1 unidad económica disponible."],
+      ["Comerciar","Intercambia recursos utilizando el mercado. Edad I = 1 rec. / Edad II = 2 rec. / Edad III = 3 rec. / Edad IV = 4 rec."]
     ],
     technology: [
       ["Investigar","Investiga tecnologías disponibles."],
@@ -33,7 +32,7 @@ window.PLAYER_MAT_CIVS.francos = {
       }
     ],
     military: [
-      ["Entrenar","Entrena tantas unidades militares disponibles como puedas pagar."],
+      ["Entrenar","Entrena unidades militares disponibles. Edad I = 1 rec. / Edad II = 2 rec. / Edad III = 3 rec. / Edad IV = 4 rec."],
       {name:"Instruir", cost:{gold:1}, text:"Obtén +1 poder de pelea."}
     ]
   },
