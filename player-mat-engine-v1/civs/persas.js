@@ -68,7 +68,7 @@ window.PLAYER_MAT_CIVS.persas = {
     {id:"mill",name:"Campamento Productivo",image:"assets/buildings/molino.png",cost:{wood:3}},
     {id:"port",name:"Puerto",image:"assets/buildings/puerto.png",cost:{wood:4,stone:2}},
     {id:"barracks",name:"Cuartel",image:"assets/buildings/cuartel.png",cost:{wood:1,stone:3,gold:1}},
-    {id:"tower",name:"Torre",image:"assets/buildings/torre.png",cost:{stone:3,wood:2}}
+    {id:"tower",name:"Torre",image:"assets/buildings/torre.png",cost:{stone:3,wood:2}},
     {id:"wall", name:"Muralla", image:""},
   ],
   ages: [
