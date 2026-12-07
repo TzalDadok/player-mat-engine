@@ -24,10 +24,10 @@ window.PLAYER_MAT_CIVS.vikingos = {
       {kind:"terrain",label:"Modificar Terreno",items:[
         {name:"Irrigar",cost:{wood:3,food:3,stone:3},text:"Convierte un hexágono de Desierto en Llanura."},
         {name:"Drenar",cost:{wood:5,food:5,stone:5},text:"Convierte un hexágono de Agua en Desierto."},
-        {name:"Fortificar",cost:{wood:3},text:"Agrega empalizada a un lado de un hexágono."}
-      ]}
+]}
     ],
     military: [
+      ["Demoler","Destruye una edificación enemiga. Requiere una unidad militar en el hexágono o en uno de los hexágonos que comparten su lado o vértice. Una por turno."],
       ["Entrenar","Entrena unidades militares disponibles."],
       {name:"Instruir",cost:{gold:1},text:"Obtén +1 poder de pelea."}
     ]
