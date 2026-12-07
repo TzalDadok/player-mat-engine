@@ -2067,3 +2067,18 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
 .sidebar .action.tech .terrain-action-group>.terrain-item:nth-of-type(1){
   border-bottom:0;
 }
+
+
+/* Modificar Terreno: recuperar el icono original de pico. */
+.sidebar .action.tech .terrain-action-label:before{
+  content:"⛏";
+  position:absolute;
+  left:1px;
+  top:50%;
+  width:18px;
+  text-align:center;
+  font-size:16px;
+  line-height:18px;
+  transform:translateY(-50%);
+  filter:grayscale(1) brightness(.25);
+}
