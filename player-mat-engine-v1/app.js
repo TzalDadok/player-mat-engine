@@ -40,20 +40,34 @@
     const rowUnits = row => row && row.kind === 'terrain' ? row.items.length : 1;
     const groupUnits = group => group.rows.reduce((total,row)=>total+rowUnits(row),0);
     const totalUnits = groups.reduce((total,group)=>total+groupUnits(group),0);
-    const cmPerPx = 2.54/96;
-    const fixedPerGroup = .72 + 11*cmPerPx; // encabezado + bordes + padding vertical
-    const unitCm = (15.6 - .95 - groups.length*fixedPerGroup)/totalUnits;
-    sidebar.style.gridTemplateRows = [
-      '.95cm',
-      ...groups.map(group=>`${(fixedPerGroup+groupUnits(group)*unitCm).toFixed(4)}cm`)
-    ].join(' ');
-    const renderGroup = group => {
-      const weights = group.rows.map(row=>rowUnits(row)+'fr').join(' ');
-      return `<section class="action ${group.cls}" style="--action-row-weights:${weights}"><div class="action-head"><span class="action-num">${group.num}</span><span>${group.title}</span><small>${group.hint||'Elegí 1 acción'}</small></div><div class="action-body">${group.rows.map(renderActionRow).join('')}</div></section>`;
-    };
+    const renderGroup = group => `<section class="action ${group.cls}"><div class="action-head"><span class="action-num">${group.num}</span><span>${group.title}</span><small>${group.hint||'Elegí 1 acción'}</small></div><div class="action-body">${group.rows.map(renderActionRow).join('')}</div></section>`;
     sidebar.innerHTML = `<div class="sidebar-title"><b>TU TURNO</b><small>Elegí 1 acción por categoría, en el orden que quieras.</small></div>${groups.map(renderGroup).join('')}`;
-  }
 
+    // Medir los encabezados, bordes y padding reales; el espacio restante se divide
+    // en unidades idénticas entre todas las acciones, sin alturas estimadas.
+    const title = sidebar.querySelector('.sidebar-title');
+    const sections = [...sidebar.querySelectorAll('.action')];
+    const titleHeight = title.getBoundingClientRect().height;
+    const overheads = sections.map(section => {
+      const head = section.querySelector('.action-head');
+      const body = section.querySelector('.action-body');
+      const bodyStyle = getComputedStyle(body);
+      const sectionStyle = getComputedStyle(section);
+      return head.getBoundingClientRect().height
+        + parseFloat(bodyStyle.paddingTop) + parseFloat(bodyStyle.paddingBottom)
+        + parseFloat(sectionStyle.borderTopWidth) + parseFloat(sectionStyle.borderBottomWidth);
+    });
+    const available = sidebar.clientHeight - titleHeight - overheads.reduce((sum,value)=>sum+value,0);
+    const unitHeight = available / totalUnits;
+    sidebar.style.gridTemplateRows = [
+      `${titleHeight}px`,
+      ...groups.map((group,index)=>`${overheads[index] + groupUnits(group)*unitHeight}px`)
+    ].join(' ');
+    sections.forEach((section,index) => {
+      section.querySelector('.action-body').style.gridTemplateRows =
+        `repeat(${groupUnits(groups[index])}, minmax(0, 1fr))`;
+    });
+  }
   function nodeTextHTML(text){
     const safe = esc(text).replace(/\\n/g,'<br>');
     return safe.replace(/(Unidad disponible:[^.<]*(?:\.)?)/gi,'<strong>$1</strong>');
