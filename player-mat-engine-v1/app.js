@@ -19,9 +19,9 @@
     return `<span class="inline-cost">${Object.entries(cost).filter(([,v])=>v!==undefined).map(([k,v])=>`<span class="cost-item"><span class="ri">${R[k]||k}</span>${esc(v)}</span>`).join('')}</span>`;
   }
 
-  function renderActionRow(row){
+  function renderActionRows(row){
     if (row && row.kind === 'terrain') {
-      return `<div class="action-row terrain-row" style="grid-row:span ${row.items.length}"><b>${esc(row.label)}</b><div class="terrain-list" style="grid-template-rows:repeat(${row.items.length},minmax(0,1fr))">${row.items.map(item=>`<div class="terrain-item"><div class="terrain-top"><span class="terrain-name">${esc(item.name)}</span>${renderInlineCost(item.cost)}</div><div class="terrain-text">${esc(item.text)}</div></div>`).join('')}</div></div>`;
+      return row.items.map((item,index)=>`<div class="action-row terrain-action-row"><b>${index===0?esc(row.label):''}</b><div class="terrain-item"><div class="terrain-top"><span class="terrain-name">${esc(item.name)}</span>${renderInlineCost(item.cost)}</div><div class="terrain-text">${esc(item.text)}</div></div></div>`).join('');
     }
     if (row && row.name) {
       return `<div class="action-row"><b>${esc(row.name)}</b><span class="action-row-detail"><span>${esc(row.text)}</span>${renderInlineCost(row.cost)}</span></div>`;
@@ -40,7 +40,7 @@
     const rowUnits = row => row && row.kind === 'terrain' ? row.items.length : 1;
     const groupUnits = group => group.rows.reduce((total,row)=>total+rowUnits(row),0);
     const totalUnits = groups.reduce((total,group)=>total+groupUnits(group),0);
-    const renderGroup = group => `<section class="action ${group.cls}"><div class="action-head"><span class="action-num">${group.num}</span><span>${group.title}</span><small>${group.hint||'Elegí 1 acción'}</small></div><div class="action-body">${group.rows.map(renderActionRow).join('')}</div></section>`;
+    const renderGroup = group => `<section class="action ${group.cls}"><div class="action-head"><span class="action-num">${group.num}</span><span>${group.title}</span><small>${group.hint||'Elegí 1 acción'}</small></div><div class="action-body">${group.rows.map(renderActionRows).join('')}</div></section>`;
     sidebar.innerHTML = `<div class="sidebar-title"><b>TU TURNO</b><small>Elegí 1 acción por categoría, en el orden que quieras.</small></div>${groups.map(renderGroup).join('')}`;
 
     // Medir los encabezados, bordes y padding reales; el espacio restante se divide
