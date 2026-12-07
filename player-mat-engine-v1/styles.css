@@ -1958,3 +1958,18 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
 .age-action-count:first-child b{
   filter:grayscale(1) brightness(0) invert(1);
 }
+
+
+/* Distribución uniforme de la barra izquierda: título + cuatro bloques de acción.
+   Se conserva la tipografía existente. */
+.sidebar{
+  grid-template-rows:.95cm repeat(4,minmax(0,1fr));
+}
+.sidebar>.action{
+  min-height:0;
+  min-width:0;
+}
+.sidebar>.action .action-body{
+  min-height:0;
+  flex:1 1 0;
+}
