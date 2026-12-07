@@ -74,7 +74,6 @@ window.PLAYER_MAT_CIVS.britanicos = {
     {id:"port", name:"Puerto", image:"assets/buildings/puerto.png", cost:{wood:4,stone:2}},
     {id:"barracks", name:"Cuartel", image:"assets/buildings/cuartel.png", cost:{wood:1,stone:3,gold:1}},
     {id:"tower", name:"Torre", image:"assets/buildings/torre.png", cost:{stone:3,wood:2}},
-    {id:"wall", name:"Muralla", image:""},
   ],
   ages: [
     {id:"dark", roman:"I", name:"ALTA EDAD MEDIA", image:"assets/ages/alta-centro-urbano.jpg"},
@@ -83,7 +82,7 @@ window.PLAYER_MAT_CIVS.britanicos = {
     {id:"imperial", roman:"IV", name:"EDAD IMPERIAL", image:"assets/ages/imperial.png", cost:{food:8,wood:6,stone:4,gold:5}}
   ],
   nodes: [
-    {age:"feudal", building:"wall", type:"building", title:"Muralla", cost:{wood:3}},
+    {age:"feudal", building:"tc", type:"military-building", title:"Muralla", cost:{wood:3}, text:"Bloquea el movimiento por el lado donde se construye."},
     {age:"dark", building:"tc", type:"civil", title:"Aldeano", cost:{food:2}},
     {age:"dark", building:"mill", type:"civil", title:"Aldeano", cost:{food:2}},
     {age:"dark", building:"mill", type:"building", title:"Granja", cost:{wood:2}, text:"Produce 2 Comidas."},
