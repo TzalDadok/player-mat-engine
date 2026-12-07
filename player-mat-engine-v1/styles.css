@@ -1200,9 +1200,9 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
 .sidebar .action.econ .action-body{display:grid;grid-template-rows:repeat(3,minmax(0,1fr))}
 .sidebar .action.mil .action-body{display:grid;grid-template-rows:repeat(2,minmax(0,1fr))}
 .sidebar .action.tech .action-body{display:grid;grid-template-rows:minmax(0,1fr) minmax(0,1fr) minmax(0,3fr);gap:0}
-.sidebar .action.tech .action-row:nth-child(3){display:grid;grid-template-columns:82px minmax(0,1fr);grid-template-rows:minmax(0,1fr);align-items:stretch;column-gap:6px;min-width:0;padding:4px 0 0;overflow:hidden}
-.sidebar .action.tech .action-row:nth-child(3)>b{display:flex;align-items:center;align-self:stretch;min-height:0;height:auto;padding-left:23px;position:relative}
-.sidebar .action.tech .action-row:nth-child(3)>b:before{top:50%;transform:translateY(-50%)}
+.sidebar .action.tech .action-row.terrain-row{display:grid;grid-template-columns:82px minmax(0,1fr);grid-template-rows:minmax(0,1fr);align-items:stretch;column-gap:6px;min-width:0;padding:2px 0;overflow:hidden}
+.sidebar .action.tech .action-row.terrain-row>b{display:flex;align-items:center;align-self:stretch;min-height:0;height:auto;padding-left:23px;position:relative}
+.sidebar .action.tech .action-row.terrain-row>b:before{top:50%;transform:translateY(-50%)}
 .sidebar .action.tech .terrain-list{display:grid;grid-template-rows:repeat(3,minmax(0,1fr));gap:3px;min-height:0;min-width:0}
 .sidebar .action.tech .terrain-item{display:flex;flex-direction:column;justify-content:center;min-height:0;min-width:0;padding:2px 6px;overflow:hidden;background:#edf5df;border:1px solid #81b66b}
 .sidebar .action.tech .terrain-top{display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0}
@@ -1965,3 +1965,8 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
 .sidebar{
   grid-template-rows:.95cm minmax(0,1.69cm) minmax(0,3.60cm) minmax(0,6.00cm) minmax(0,3.26cm);
 }
+
+
+/* Reparto automático: cada acción ocupa una unidad vertical idéntica.
+   Los pesos se calculan desde los datos; Modificar Terreno aporta una unidad por subacción. */
+.sidebar .action .action-body{display:grid;grid-template-rows:var(--action-row-weights);}
