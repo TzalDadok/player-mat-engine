@@ -27,11 +27,11 @@ window.PLAYER_MAT_CIVS.britanicos = {
         items:[
           {name:"Irrigar", cost:{wood:3,food:3,stone:3}, text:"Convierte un hexágono de Desierto en Llanura."},
           {name:"Drenar", cost:{wood:5,food:5,stone:5}, text:"Convierte un hexágono de Agua en Desierto."},
-          {name:"Fortificar", cost:{wood:3}, text:"Agrega empalizada a un lado de un hexágono."}
-        ]
+]
       }
     ],
     military: [
+      ["Demoler","Destruye una edificación enemiga. Requiere una unidad militar en el hexágono o en uno de los hexágonos que comparten su lado o vértice. Una por turno."],
       ["Entrenar","Entrena unidades militares disponibles."],
       {name:"Instruir", cost:{gold:1}, text:"Obtén +1 poder de pelea."}
     ]
@@ -74,6 +74,7 @@ window.PLAYER_MAT_CIVS.britanicos = {
     {id:"port", name:"Puerto", image:"assets/buildings/puerto.png", cost:{wood:4,stone:2}},
     {id:"barracks", name:"Cuartel", image:"assets/buildings/cuartel.png", cost:{wood:1,stone:3,gold:1}},
     {id:"tower", name:"Torre", image:"assets/buildings/torre.png", cost:{stone:3,wood:2}}
+    {id:"wall", name:"Muralla", image:""},
   ],
   ages: [
     {id:"dark", roman:"I", name:"ALTA EDAD MEDIA", image:"assets/ages/alta-centro-urbano.jpg"},
@@ -82,6 +83,7 @@ window.PLAYER_MAT_CIVS.britanicos = {
     {id:"imperial", roman:"IV", name:"EDAD IMPERIAL", image:"assets/ages/imperial.png", cost:{food:8,wood:6,stone:4,gold:5}}
   ],
   nodes: [
+    {age:"feudal", building:"wall", type:"building", title:"Muralla", cost:{wood:3}},
     {age:"dark", building:"tc", type:"civil", title:"Aldeano", cost:{food:2}},
     {age:"dark", building:"mill", type:"civil", title:"Aldeano", cost:{food:2}},
     {age:"dark", building:"mill", type:"building", title:"Granja", cost:{wood:2}, text:"Produce 2 Comidas."},
