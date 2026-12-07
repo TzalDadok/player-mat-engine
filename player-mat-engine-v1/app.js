@@ -21,7 +21,7 @@
 
   function renderActionRow(row){
     if (row && row.kind === 'terrain') {
-      return `<div class="action-row terrain-row"><b>${esc(row.label)}</b><div class="terrain-list">${row.items.map(item=>`<div class="terrain-item"><div class="terrain-top"><span class="terrain-name">${esc(item.name)}</span>${renderInlineCost(item.cost)}</div><div class="terrain-text">${esc(item.text)}</div></div>`).join('')}</div></div>`;
+      return `<div class="action-row terrain-row"><b>${esc(row.label)}</b><div class="terrain-list" style="grid-template-rows:repeat(${row.items.length},minmax(0,1fr))">${row.items.map(item=>`<div class="terrain-item"><div class="terrain-top"><span class="terrain-name">${esc(item.name)}</span>${renderInlineCost(item.cost)}</div><div class="terrain-text">${esc(item.text)}</div></div>`).join('')}</div></div>`;
     }
     if (row && row.name) {
       return `<div class="action-row"><b>${esc(row.name)}</b><span class="action-row-detail"><span>${esc(row.text)}</span>${renderInlineCost(row.cost)}</span></div>`;
@@ -31,12 +31,27 @@
   }
 
   function renderSidebar(c){
-    const action = (num, cls, title, rows, hint='Elegí 1 acción') => `<section class="action ${cls}"><div class="action-head"><span class="action-num">${num}</span><span>${title}</span><small>${hint}</small></div><div class="action-body">${rows.map(renderActionRow).join('')}</div></section>`;
-    sidebar.innerHTML = `<div class="sidebar-title"><b>TU TURNO</b><small>Elegí 1 acción por categoría, en el orden que quieras.</small></div>
-      ${action('↗','move','MOVER',[['Mover','Mueve tus unidades.']],'1 vez por turno')}
-      ${action('⚙','econ','ECONOMÍA',c.turn.economy)}
-      ${action('▤','tech','TECNOLOGÍA',c.turn.technology)}
-      ${action('⚔','mil','MILITAR',c.turn.military)}`;
+    const groups = [
+      {num:'↗',cls:'move',title:'MOVER',rows:[['Mover','Mueve tus unidades.']],hint:'1 vez por turno'},
+      {num:'⚙',cls:'econ',title:'ECONOMÍA',rows:c.turn.economy},
+      {num:'▤',cls:'tech',title:'TECNOLOGÍA',rows:c.turn.technology},
+      {num:'⚔',cls:'mil',title:'MILITAR',rows:c.turn.military}
+    ];
+    const rowUnits = row => row && row.kind === 'terrain' ? row.items.length : 1;
+    const groupUnits = group => group.rows.reduce((total,row)=>total+rowUnits(row),0);
+    const totalUnits = groups.reduce((total,group)=>total+groupUnits(group),0);
+    const cmPerPx = 2.54/96;
+    const fixedPerGroup = .72 + 11*cmPerPx; // encabezado + bordes + padding vertical
+    const unitCm = (15.6 - .95 - groups.length*fixedPerGroup)/totalUnits;
+    sidebar.style.gridTemplateRows = [
+      '.95cm',
+      ...groups.map(group=>`${(fixedPerGroup+groupUnits(group)*unitCm).toFixed(4)}cm`)
+    ].join(' ');
+    const renderGroup = group => {
+      const weights = group.rows.map(row=>rowUnits(row)+'fr').join(' ');
+      return `<section class="action ${group.cls}" style="--action-row-weights:${weights}"><div class="action-head"><span class="action-num">${group.num}</span><span>${group.title}</span><small>${group.hint||'Elegí 1 acción'}</small></div><div class="action-body">${group.rows.map(renderActionRow).join('')}</div></section>`;
+    };
+    sidebar.innerHTML = `<div class="sidebar-title"><b>TU TURNO</b><small>Elegí 1 acción por categoría, en el orden que quieras.</small></div>${groups.map(renderGroup).join('')}`;
   }
 
   function nodeTextHTML(text){
