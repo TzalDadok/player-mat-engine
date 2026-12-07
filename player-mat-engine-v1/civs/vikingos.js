@@ -34,7 +34,7 @@ window.PLAYER_MAT_CIVS.vikingos = {
   },
   unitReference: {
     units: [
-      {name:"Aldeano",force:0,range:0,move:1, moveUpgrade:1,forceUpgrade:1},
+      {name:"Aldeano",force:0,range:0,move:1,forceUpgrade:1},
       {name:"Milicia",force:2,range:0,move:1},
       {name:"Arquero",force:1,range:1,move:1},
       {name:"Galera",force:2,range:0,move:1},
@@ -73,7 +73,7 @@ window.PLAYER_MAT_CIVS.vikingos = {
     {id:"imperial",roman:"IV",name:"EDAD IMPERIAL",image:"assets/ages/imperial.png",cost:{food:8,wood:6,stone:4,gold:5}}
   ],
   nodes: [
-    {age:"dark",building:"tc",type:"civil",title:"Aldeano",cost:{food:1}},
+    {age:"dark",building:"tc",type:"civil",title:"Aldeano",cost:{food:2}},
     {age:"dark",building:"tc",type:"tech",title:"Telar",cost:{food:1,wood:1},text:"Tus aldeanos adquieren +1 Fuerza. Ahora pueden entrar a la batalla."},
     {age:"dark",building:"other",type:"tech",title:"Asent. Vikingo",cost:{food:1,wood:2},text:"Al tomar un hexágono con granjas enemigas sin defensa militar, estas pasan a tu posesión en lugar de destruirse."},
     {age:"dark",building:"mill",type:"tech",title:"Recolección",cost:{food:1,wood:2},text:"Al PRODUCIR en Frutos Silvestres, obtenés +1 Comida adicional, una vez por acción."},
@@ -85,7 +85,7 @@ window.PLAYER_MAT_CIVS.vikingos = {
 
     {age:"feudal",building:"tc",type:"tech",title:"Saqueos",cost:{food:2,gold:1},text:"Si un enemigo produce más de 1 recurso y un Aldeano Vikingo está en un hexágono adyacente, 1 recurso de esa producción pasa al hexágono del Aldeano Vikingo."},
     {age:"feudal",building:"mill",type:"civil",title:"Aldeano",cost:{food:2}},
-    {age:"feudal",building:"mill",type:"tech",title:"Carretilla",cost:{wood:1,gold:1},text:"Los Aldeanos obtienen +1 Movimiento."},
+    {age:"feudal",building:"mill",type:"tech",title:"Carretilla",cost:{wood:1,gold:1},text:"Cada Aldeano aporta +2 de capacidad de gasto en el hexágono que ocupa, en lugar de +1."},
     {age:"castles",building:"tc",type:"tech",title:"Maestros Artesanos",cost:{food:3,gold:4},text:"Al construir, podés sustituir el pago de 1 piedra por 2 maderas."},
     {age:"feudal",building:"port",type:"tech",title:"Pesca Avanzada",cost:{food:2,wood:2},text:"Pesqueros producen +1 Comida."},
     {age:"dark",building:"port",type:"tech",title:"Drakkar",cost:{wood:2,gold:2},text:"La Galera puede transportar hasta 6 unidades."},
