@@ -158,14 +158,14 @@
 
       <section class="chapter" id="conceptos">
         <div class="chapter-head"><div class="ch-num">1</div><div><small>Conocer el juego</small><h2>Conceptos básicos</h2></div></div>
-        <p class="lead-section">Cada decisión ocurre sobre un tablero de hexágonos. Las fichas de recursos están físicamente en el mapa y las unidades compiten por producir, construir, desplazarse y controlar posiciones.</p>
+        <p class="lead-section">Cada decisión ocurre sobre un tablero de hexágonos. Los recursos tienen reservas limitadas y permanecen físicamente en el mapa. Las unidades determinan cuánto puede gastar cada jugador desde los territorios que controla.</p>
 
         <section class="section" id="territorios">
           <h3>1.1. Territorios</h3>
           <p>El tablero se compone de hexágonos, llamados <strong>territorios</strong>. Existen cuatro grandes tipos: <strong>Centro Urbano, primarios, secundarios y Maravilla</strong>.</p>
           <div class="cards">
             <div class="mini-card special"><b>Centro Urbano (CU)</b><p>Hexágono inicial propio de cada civilización. No es un edificio ni una ficha construible y no otorga puntos territoriales.</p></div>
-            <div class="mini-card economy"><b>Territorios primarios</b><p>Producen Madera, Comida, Oro o Piedra. Valen 2 puntos por hexágono controlado en Competitivo.</p></div>
+            <div class="mini-card economy"><b>Territorios primarios</b><p>Almacenan reservas limitadas de Madera, Comida, Oro o Piedra. Valen 2 puntos por hexágono controlado en Competitivo.</p></div>
             <div class="mini-card tech"><b>Territorios secundarios</b><p>Agua, Desierto, Llanura y Montaña. Valen 1 punto por hexágono controlado en Competitivo.</p></div>
             <div class="mini-card military"><b>Maravilla</b><p>Territorio central que puede otorgar una estrella, 10 puntos y un beneficio de INSTRUIR. No agrega puntos territoriales extra.</p></div>
           </div>
@@ -173,15 +173,15 @@
           <div class="rule"><b>Regla de control</b>Un hexágono está controlado cuando solo un jugador mantiene presencia en él, mediante al menos una unidad o una construcción propia (incluido su Centro Urbano). Tener varias unidades no multiplica la cantidad de territorios controlados. Al retirar toda presencia propia, se pierde el control.</div>
           <p><strong>Territorio disputado:</strong> si hay presencia de dos jugadores en un mismo hexágono y no se libra combate, <strong>ninguno lo controla</strong>. Sus unidades y construcciones permanecen allí, pero ninguno puede <strong>producir, gastar los recursos almacenados ni utilizar las funciones de sus construcciones</strong> en ese hexágono.</p>
           <p>Si uno de los jugadores retira toda su presencia, el otro <strong>recupera el control inmediatamente</strong> siempre que conserve unidades o construcciones allí. No hace falta reconquistar el territorio ni realizar una acción adicional.</p>
-          <p>Los recursos permanecen físicamente en el hexágono y <strong>solo pueden gastarse mientras ese territorio esté controlado</strong> por el jugador. La ubicación de los recursos no determina por sí sola el control.</p>
+          <p>Los recursos permanecen físicamente en el hexágono y <strong>solo pueden gastarse mientras ese territorio esté controlado</strong> por el jugador. La ubicación de los recursos no determina por sí sola el control. La capacidad de gasto disponible en cada hexágono depende de los Aldeanos presentes y de los Campamentos Productivos conectados.</p>
 
           <h4>B. Territorios primarios</h4>
           <div class="terrain-grid">
-            <article class="terrain"><span class="terrain-icon">🫐</span><span class="value">2 PUNTOS</span><h4>Frutos silvestres</h4><p>Cada Aldeano produce <strong>1 Comida</strong>. Un <strong>Campamento Productivo</strong> ubicado aquí produce 2 Comidas al activarse.</p></article>
-            <article class="terrain"><span class="terrain-icon">🐑</span><span class="value">2 PUNTOS</span><h4>Animales</h4><p>Cada Aldeano produce <strong>1 Comida</strong>. Un <strong>Campamento Productivo</strong> ubicado aquí produce 2 Comidas al activarse.</p></article>
-            <article class="terrain"><span class="terrain-icon">🪙</span><span class="value">2 PUNTOS</span><h4>Cantera de Oro</h4><p>Cada Aldeano produce <strong>1 Oro</strong>, salvo mejoras. Un <strong>Campamento Productivo</strong> ubicado aquí produce 2 recursos al activarse.</p></article>
-            <article class="terrain"><span class="terrain-icon">🪨</span><span class="value">2 PUNTOS</span><h4>Cantera de Piedra</h4><p>Cada Aldeano produce <strong>1 Piedra</strong>, salvo mejoras. Un <strong>Campamento Productivo</strong> ubicado aquí produce 2 recursos al activarse.</p></article>
-            <article class="terrain"><span class="terrain-icon">🌲</span><span class="value">2 PUNTOS</span><h4>Bosque</h4><p>Cada Aldeano produce <strong>1 Madera</strong>, salvo mejoras. Un <strong>Campamento Productivo</strong> ubicado aquí produce 2 recursos al activarse.</p></article>
+            <article class="terrain"><span class="terrain-icon">🫐</span><span class="value">2 PUNTOS</span><h4>Frutos silvestres</h4><p>Almacena Comida. Cada Aldeano presente aporta +1 capacidad de gasto de Comida. Un Campamento Productivo conectado aporta +1 capacidad adicional.</p></article>
+            <article class="terrain"><span class="terrain-icon">🐑</span><span class="value">2 PUNTOS</span><h4>Animales</h4><p>Almacena Comida. Cada Aldeano presente aporta +1 capacidad de gasto de Comida. Un Campamento Productivo conectado aporta +1 capacidad adicional.</p></article>
+            <article class="terrain"><span class="terrain-icon">🪙</span><span class="value">2 PUNTOS</span><h4>Cantera de Oro</h4><p>Almacena Oro. Cada Aldeano presente aporta +1 capacidad de gasto de Oro. Un Campamento Productivo conectado aporta +1 capacidad adicional.</p></article>
+            <article class="terrain"><span class="terrain-icon">🪨</span><span class="value">2 PUNTOS</span><h4>Cantera de Piedra</h4><p>Almacena Piedra. Cada Aldeano presente aporta +1 capacidad de gasto de Piedra. Un Campamento Productivo conectado aporta +1 capacidad adicional.</p></article>
+            <article class="terrain"><span class="terrain-icon">🌲</span><span class="value">2 PUNTOS</span><h4>Bosque</h4><p>Almacena Madera. Cada Aldeano presente aporta +1 capacidad de gasto de Madera. Un Campamento Productivo conectado aporta +1 capacidad adicional.</p></article>
           </div>
           <h4>C. Territorios secundarios</h4>
           <div class="terrain-grid">
@@ -197,17 +197,19 @@
         <section class="section" id="recursos">
           <h3>1.2. Recursos</h3>
           <div class="badge-legend"><span>🪵 Madera</span><span>🥩 Comida</span><span>🪙 Oro</span><span>🪨 Piedra</span></div>
-          <p>Los recursos se representan con fichas físicas y <strong>permanecen en el mapa</strong>. No existe una reserva personal fuera del tablero. Producir agrega fichas al hexágono; pagar un costo devuelve las fichas gastadas al suministro general.</p>
-          <h4>A. Control de recursos</h4>
-          <p>Los recursos permanecen en el mapa y pertenecen al jugador que <strong>controla el hexágono</strong>. Un hexágono se controla mediante una unidad o edificio propio; si no queda presencia propia, deja de estar controlado.</p>
-          <p>Podés pagar cualquier costo con recursos que estén en <strong>cualquier hexágono que controles</strong>, sin importar la distancia ni la conexión entre territorios. Si perdés el control de un hexágono, los recursos quedan allí, pero ya no podés gastarlos ni venderlos hasta recuperar el control.</p>
-          <p><strong>Sin territorios controlados:</strong> desaparecen las conexiones y la ficha de hexágono adherido a la red. Las tecnologías que dependían exclusivamente de la red quedan pendientes de adaptación por civilización.</p>
+          <p>Los recursos se representan con fichas físicas, tienen una <strong>cantidad limitada en cada hexágono</strong> y permanecen en el mapa. No existe una reserva personal ni una acción para producirlos: el jugador utiliza las fichas que ya están disponibles en los territorios. Al pagar un costo, las fichas gastadas se retiran del tablero y vuelven al suministro general.</p>
+          <h4>A. Control y capacidad de gasto</h4>
+          <p>Los recursos de un hexágono solo pueden gastarse mientras ese territorio esté <strong>controlado por el jugador</strong>. Un hexágono se controla mediante una unidad o construcción propia. Si se pierde el control, sus recursos permanecen allí, pero no pueden gastarse ni venderse hasta recuperar el control.</p>
+          <p><strong>Cada Aldeano aporta 1 punto de capacidad de gasto</strong> para los recursos del hexágono que ocupa. La capacidad se calcula por separado en cada hexágono y solo sirve para gastar el recurso que allí se encuentra.</p>
+          <p><strong>El Campamento Productivo aporta 1 punto adicional de capacidad de gasto</strong> en cada uno de los tres hexágonos que comparten el vértice donde está construido. No es necesario tener un Aldeano en esos hexágonos para aprovechar ese punto adicional, pero cada territorio debe estar controlado por el jugador.</p>
+          <p>Para pagar un costo, la cantidad de recursos que se retira de cada hexágono no puede superar su capacidad de gasto disponible ni las fichas que queden allí. Se pueden combinar recursos de varios hexágonos para completar un mismo costo, siempre respetando la capacidad individual de cada uno.</p>
+          <p>La capacidad no se consume al utilizarla: se vuelve a calcular para cada acción. Por eso, una misma capacidad puede utilizarse en la acción económica, tecnológica y militar del mismo turno. La capacidad no permite gastar recursos inexistentes ni acceder a territorios disputados.</p>
           <div class="note"><b>Los recursos sobreviven a la conquista</b>Si un enemigo toma un territorio, sus fichas de Madera, Comida, Oro y Piedra <strong>quedan sobre el mapa</strong>. También permanecen cuando una civilización es eliminada.</div>
         </section>
 
         <section class="section" id="unidades">
           <h3>1.3. Unidades</h3>
-          <div class="cards"><div class="mini-card economy"><b>Unidades económicas · Naranja</b><p>Producen recursos, construyen y realizan tareas económicas. Incluyen Aldeanos, Pesqueros y transportes según cada civilización.</p></div><div class="mini-card military"><b>Unidades militares · Celeste</b><p>Atacan, defienden y disputan territorios. Incluyen infantería, arquería, caballería, barcos de guerra y asedio habilitados por el mat.</p></div></div>
+          <div class="cards"><div class="mini-card economy"><b>Unidades económicas · Naranja</b><p>Permiten acceder a recursos, construir y realizar tareas económicas. Incluyen Aldeanos, Pesqueros y transportes según cada civilización.</p></div><div class="mini-card military"><b>Unidades militares · Celeste</b><p>Atacan, defienden y disputan territorios. Incluyen infantería, arquería, caballería, barcos de guerra y asedio habilitados por el mat.</p></div></div>
           <p><strong>Límite de Aldeanos:</strong> cada jugador puede tener un máximo de <strong>5 Aldeanos en juego</strong> al mismo tiempo. Este límite se mantiene durante todas las Edades y no aumenta al avanzar de Edad.</p>
           <h4>A. Atributos</h4>
           <div class="badge-legend"><span>⚔ Fuerza: valor en batalla</span><span>◎ Alcance: apoyo a distancia</span><span>👣 Movimiento: desplazamiento</span></div>
@@ -217,10 +219,10 @@
 
           <h3 style="margin-top:35px">1.4. Edificios</h3>
           <div class="cards"><div class="mini-card economy"><b>Edificios económicos · Rojo</b><p>Habilitan producción, entrenamiento económico y desarrollo de actividades económicas.</p></div><div class="mini-card military"><b>Edificios militares · Violeta</b><p>Habilitan tropas, fortificaciones y efectos en combate.</p></div></div>
-          <p>En general, un jugador puede tener <strong>un edificio de cada tipo</strong> construido, excepto el <strong>Campamento Productivo</strong>, que no tiene límite global y admite como máximo uno por hexágono. Su construcción requiere un Aldeano presente en el terreno de construcción; el costo se paga con recursos disponibles en tus hexágonos controlados. Si un edificio es destruido, regresa al mat para poder reconstruirse.</p>
+          <p>En general, un jugador puede tener <strong>un edificio de cada tipo</strong> construido, excepto el <strong>Campamento Productivo</strong>, que no tiene límite global. El Campamento Productivo se construye en un <strong>vértice compartido por tres hexágonos</strong>, y cada jugador puede tener como máximo uno en cada vértice. Para construirlo debe haber un Aldeano propio en uno de esos tres hexágonos; el costo se paga respetando la capacidad de gasto de los territorios controlados. Si un edificio es destruido, regresa al mat para poder reconstruirse.</p>
           <div class="table-wrap"><table><thead><tr><th>Construcción base</th><th>Costo de referencia</th><th>Uso habitual</th></tr></thead><tbody>
             <tr><td>Centro Urbano</td><td>Sin costo (inicial)</td><td>Hexágono de origen; no es edificio.</td></tr>
-            <tr><td>Campamento Productivo</td><td class="cost">🪵 3</td><td>Se construye en recursos de Comida, Madera, Oro o Piedra; produce 2 recursos por sí solo al activar su hexágono.</td></tr>
+            <tr><td>Campamento Productivo</td><td class="cost">🪵 3</td><td>Se construye en un vértice compartido por tres hexágonos. Aporta +1 capacidad de gasto en cada uno de esos tres territorios controlados.</td></tr>
             <tr><td>Puerto</td><td class="cost">🪵 4 · 🪨 2</td><td>Unidades navales y pesca.</td></tr>
             <tr><td>Cuartel</td><td class="cost">🪵 1 · 🪨 3 · 🪙 1</td><td>Entrenamiento militar terrestre.</td></tr>
             <tr><td>Torre</td><td class="cost">🪨 3 · 🪵 2</td><td>Defensa y tecnologías de la civilización, si está disponible.</td></tr>
@@ -233,19 +235,19 @@
           <div class="rule"><b>Exploración de Montañas</b>Cada Montaña puede ser explorada <strong>una sola vez</strong>. Cuando una unidad se mueve desde una Montaña hacia un hexágono que no sea Montaña, el jugador puede sacar <strong>1 carta de Exploración</strong>, siempre que esa Montaña no haya sido explorada anteriormente. La Montaña debe marcarse como explorada para que no vuelva a otorgar una carta.</div>
           <h4>A. Cartas de Economía</h4>
           <div class="table-wrap"><table><thead><tr><th>Carta</th><th>Efecto</th></tr></thead><tbody>
-            <tr><td><strong>Alijo</strong></td><td>Colocá 2 recursos de tu elección en un hexágono donde tengas un Aldeano.</td></tr>
+            <tr><td><strong>Alijo</strong></td><td>Elegí un hexágono controlado donde tengas un Aldeano. Este aporta +2 capacidad de gasto en ese hexágono durante una acción de este turno.</td></tr>
             <tr><td><strong>Tesoro</strong></td><td>Colocá 2 Oro en el hexágono de exploración donde encontraste esta carta. <strong>Mostrala inmediatamente y descartala.</strong></td></tr>
-            <tr><td><strong>Manos Extra</strong></td><td>Un Aldeano produce +1 recurso este turno.</td></tr>
+            <tr><td><strong>Manos Extra</strong></td><td>Un Aldeano aporta +1 capacidad de gasto en el hexágono que ocupa durante una acción de este turno.</td></tr>
             <tr><td><strong>Guías Locales</strong></td><td>Una de tus unidades económicas puede moverse 1 hexágono.</td></tr>
-            <tr><td><strong>Caravana</strong></td><td>Mové hasta 3 recursos un hexágono.</td></tr>
-            <tr><td><strong>Caza Abundante</strong></td><td>Un hexágono de Animales produce +1 Comida este turno.</td></tr>
-            <tr><td><strong>Buena Cosecha</strong></td><td>Un hexágono de Frutos Silvestres produce +1 Comida este turno.</td></tr>
+            <tr><td><strong>Caravana</strong></td><td>Elegí hasta 3 recursos almacenados en un hexágono controlado: podés gastar hasta esa cantidad adicional de recursos de ese hexágono durante una acción de este turno, sin superar las fichas disponibles.</td></tr>
+            <tr><td><strong>Caza Abundante</strong></td><td>Un hexágono de Animales controlado obtiene +1 capacidad de gasto de Comida durante una acción de este turno.</td></tr>
+            <tr><td><strong>Buena Cosecha</strong></td><td>Un hexágono de Frutos Silvestres controlado obtiene +1 capacidad de gasto de Comida durante una acción de este turno.</td></tr>
           </tbody></table></div>
           <h4>B. Cartas de Tecnología</h4>
           <div class="table-wrap"><table><thead><tr><th>Carta</th><th>Efecto</th></tr></thead><tbody>
-            <tr><td><strong>Ingenio</strong></td><td>Al construir este turno, pagá 1 Madera menos.</td></tr>
+            <tr><td><strong>Ingenio</strong></td><td>Al construir este turno, reducís en 1 la cantidad de Madera que debés gastar. La capacidad de gasto se calcula sobre la cantidad efectivamente pagada.</td></tr>
             <tr><td><strong>Cartografía</strong></td><td>Mirá las 2 cartas superiores del mazo de Exploración. Devolvelas en el orden que quieras.</td></tr>
-            <tr><td><strong>Conocimiento Ancestral</strong></td><td>La próxima tecnología que investigues cuesta 1 recurso de tu elección menos.</td></tr>
+            <tr><td><strong>Conocimiento Ancestral</strong></td><td>La próxima tecnología que investigues cuesta 1 recurso menos, a tu elección. La capacidad de gasto se calcula sobre el costo reducido.</td></tr>
           </tbody></table></div>
           <h4>C. Cartas Militares</h4>
           <div class="table-wrap"><table><thead><tr><th>Carta</th><th>Efecto</th></tr></thead><tbody>
@@ -333,7 +335,7 @@
           <h3>3.2. El turno</h3>
           <p>En cada turno hay <strong>tres categorías de acción</strong>. Podés elegir como máximo una acción de cada categoría y realizarlas <strong>en el orden que prefieras</strong>.</p>
           <div class="timeline">
-            <div class="phase econ"><b>Economía</b><span>Producir, construir, entrenar o comerciar.</span></div>
+            <div class="phase econ"><b>Economía</b><span>Construir, entrenar o comerciar.</span></div>
             <div class="phase tec"><b>Tecnología</b><span>Investigar, avanzar de Edad o modificar terreno.</span></div>
             <div class="phase mil"><b>Militar</b><span>Entrenar o instruir.</span></div>
           </div>
@@ -341,7 +343,7 @@
           <div class="rule"><b>MOVER es una acción independiente</b>Además de las tres categorías, cada jugador puede realizar <strong>MOVER una vez por turno</strong>, de forma opcional. Puede hacerlo <strong>al comienzo o al final de su turno</strong>; no necesita anunciarlo previamente y no reemplaza ni consume una acción de Economía, Tecnología o Militar.</div>
           <h3>3.3. Cierre del turno</h3>
           <p>Una vez realizadas u omitidas las acciones, se resuelven los combates pendientes para determinar el control de los territorios. <strong>Solo entonces</strong> empieza el turno del siguiente jugador.</p>
-          <div class="example"><strong>Ejemplo:</strong> Podés mover al comienzo, realizar PRODUCIR, INVESTIGAR y ENTRENAR, y no volver a mover: MOVER se realiza como máximo una vez en el turno. Si provocaste una batalla, se resuelve antes de que juegue el siguiente participante.</div>
+          <div class="example"><strong>Ejemplo:</strong> Podés mover al comienzo, realizar una acción económica, INVESTIGAR y ENTRENAR, y no volver a mover: MOVER se realiza como máximo una vez en el turno. Si provocaste una batalla, se resuelve antes de que juegue el siguiente participante.</div>
         </section>
       </section>
 
@@ -355,31 +357,23 @@
           <p>La cantidad de movimientos disponibles depende de la Edad: <strong>2 movimientos en Alta Edad Media y Feudal; 3 movimientos en Castillos e Imperial</strong>. Cada movimiento permite desplazar una unidad o un grupo que parte del mismo hexágono. Las unidades de un grupo se mueven juntas y cuentan como un solo movimiento.</p>
           <p>Las unidades a pie recorren <strong>1 hexágono</strong> y las montadas <strong>2 hexágonos</strong>. Si un grupo combina unidades con distinta movilidad, avanza hasta la distancia permitida por la unidad más lenta. Se respetan las restricciones de terreno, control y movimiento indicadas en este reglamento.</p>
           <div class="rule"><b>Unidades económicas y militares</b>MOVER permite desplazar tanto unidades económicas como militares. Todas utilizan esta misma acción independiente.</div>
-          <p>Las máquinas de asedio tienen Movimiento 0: para desplazarlas deben ir acompañadas por una unidad a pie; para operarlas necesitan un Aldeano. La tecnología <strong>Carretilla</strong> permite a los Aldeanos transportar recursos durante MOVER; sin ella, no pueden llevarlos. La carga y descarga forman parte del movimiento.</p>
+          <p>Las máquinas de asedio tienen Movimiento 0: para desplazarlas deben ir acompañadas por una unidad a pie; para operarlas necesitan un Aldeano. La tecnología <strong>Carretilla</strong> otorga +1 Movimiento a los Aldeanos, tal como indica el Player Mat. Los recursos no se transportan entre hexágonos: permanecen en sus territorios.</p>
           <p>Solo las unidades con <strong>Fuerza mayor que 0</strong> pueden entrar en hexágonos controlados por otro jugador. La Fuerza 0 no impide defenderse ni recibir ataques. Al entrar en un territorio enemigo normal, el atacante puede iniciar combate o dejarlo disputado; en un Centro Urbano enemigo, el combate es obligatorio. Los combates pendientes se resuelven al final del turno.</p>
         </section>
 
         <section class="section action-section econ" id="economicas">
-          <h3>4.2. Acciones económicas</h3><div class="note"><b>Versión de juego: economía simplificada</b>La producción requiere una acción PRODUCIR (no es automática). Un Aldeano produce 1 recurso y el Campamento Productivo produce 2 por sí solo. En un mismo hexágono, el Campamento y un Aldeano producen 3 recursos base. Mantené el límite de hexágonos productivos 2/3/3/4 según la Edad. No se alteran los costos de Edad, tecnologías y unidades.</div>
-          <div class="action-title"><h4>A. PRODUCIR</h4><span class="type">Recursos</span></div>
-          <p>Al realizar esta acción, elegí hasta la cantidad de <strong>hexágonos productivos</strong> permitidos por tu Edad. Todos los Aldeanos y edificios productivos elegibles ubicados en esos hexágonos pueden producir una vez, respetando los requisitos de terreno y sus habilidades. Los recursos se toman del suministro general y se colocan <strong>en el mismo hexágono donde se produjeron</strong>.</p>
-          <table><thead><tr><th>Edad</th><th>Hexágonos que pueden producir</th></tr></thead><tbody><tr><td>I · Alta Edad Media</td><td>2</td></tr><tr><td>II · Feudal</td><td>3</td></tr><tr><td>III · Castillos</td><td>3</td></tr><tr><td>IV · Imperial</td><td>4</td></tr></tbody></table>
-          <p>Los límites de hexágonos elegibles para PRODUCIR son <strong>2 en Alta Edad Media, 3 en Feudal, 3 en Castillos y 4 en Imperial</strong>. La cantidad de Aldeanos o productores presentes dentro de un hexágono no hace que ese hexágono consuma activaciones adicionales.</p>
-          <div class="rule"><b>Granjas</b>Puede haber un máximo de <strong>2 Granjas por hexágono</strong>. Cada Granja cuesta <strong>2 Maderas</strong>. Al activar un hexágono con Granjas, produce <strong>2 Comidas por cada pareja de 1 Granja + 1 Aldeano</strong> presente allí. Por ejemplo: 2 Granjas + 2 Aldeanos producen 4 Comidas; 2 Granjas + 1 Aldeano producen 2; y 1 Granja + 2 Aldeanos produce 2. Las Granjas sin Aldeano no producen. Todo el territorio cuenta como <strong>un solo hexágono productivo</strong>.</div>
-          <div class="rule"><b>Pesca costera</b>Un Aldeano situado en un <strong>hexágono terrestre adyacente a Agua</strong> puede producir 1 Comida pescando desde la costa. Cada Aldeano de ese hexágono puede hacerlo: 2 Aldeanos producen 2 Comidas, 3 producen 3, etc. Todo el territorio terrestre cuenta como <strong>un solo hexágono productivo</strong>.</div>
-          
-
-
-
+          <h3>4.2. Acciones económicas</h3>
+          <div class="rule"><b>Capacidad de gasto: regla común a todas las acciones</b>Antes de pagar cualquier costo, calculá la capacidad disponible en cada hexágono del que quieras retirar recursos. Cada Aldeano aporta +1 en el hexágono que ocupa. Cada Campamento Productivo aporta +1 en cada uno de los tres hexágonos que comparten su vértice. Solo cuentan los territorios controlados por vos. La suma de recursos retirados de un hexágono durante una acción no puede superar su capacidad ni las fichas disponibles allí. Esta regla se aplica por igual a las acciones económicas, tecnológicas y militares.</div>
+          <p><strong>Ejemplo:</strong> un hexágono de Comida tiene 2 Aldeanos y está conectado a un Campamento Productivo. Su capacidad es 3, por lo que podés gastar hasta 3 Comidas de ese hexágono en una misma acción. Si solo tuviera 2 Aldeanos, podrías gastar hasta 2. Si un enemigo entra y el hexágono queda disputado, no podés utilizar ni sus recursos ni su capacidad.</p>
           <div class="action-title"><h4>B. CONSTRUIR</h4><span class="type">Edificio económico</span></div>
-          <p>Elegí una construcción económica o militar disponible. Debe haber un <strong>Aldeano en el hexágono elegido</strong>. Pagá el costo desde hexágonos que controles y colocá el edificio.</p>
+          <p>Elegí una construcción económica o militar disponible. Debe haber un <strong>Aldeano en el hexágono de construcción</strong>. Para un Campamento Productivo, alcanza con que haya un Aldeano en cualquiera de los tres hexágonos que comparten el vértice elegido. Pagá el costo respetando la capacidad de gasto de cada hexágono y colocá el edificio.</p>
 
           <div class="action-title"><h4>C. ENTRENAR</h4><span class="type">Unidad económica</span></div>
-          <p><strong>Aldeanos:</strong> el Centro Urbano, aunque es un hexágono y no un edificio, <strong>oficia como edificio de entrenamiento</strong>. El costo se paga con recursos de hexágonos que controles y el nuevo Aldeano aparece en el CU. Si una civilización permite entrenar Aldeanos desde otro edificio, el jugador puede elegir entrenarlo allí y colocarlo en el hexágono de ese edificio.</p>
+          <p><strong>Aldeanos:</strong> el Centro Urbano, aunque es un hexágono y no un edificio, <strong>oficia como edificio de entrenamiento</strong>. Cada Aldeano que entrenes cuesta los recursos indicados en el Player Mat. Para entrenar varias unidades en una misma acción, debés poder pagar el costo completo de cada una, respetando la capacidad de gasto de cada hexágono. Los nuevos Aldeanos aparecen en el CU. Si una civilización permite entrenar Aldeanos desde otro edificio, el jugador puede elegir entrenarlos allí y colocarlos en el hexágono de ese edificio. El límite general de 5 Aldeanos sigue vigente.</p>
           <p><strong>Unidades económicas navales:</strong> Pesqueros y transportes se entrenan normalmente en el <strong>Puerto</strong> y aparecen en el mismo hexágono de Agua donde está construido, salvo que el Player Mat indique una excepción.</p>
 
           <div class="action-title"><h4>D. COMERCIAR</h4><span class="type">Mercado global desde Alta Edad Media</span></div>
-          <p>Desde el comienzo de la partida, sin construir un Mercado, podés usar la acción económica <strong>COMERCIAR</strong> para comprar o vender hasta <strong>2 recursos</strong> (Comida, Madera o Piedra) a cambio de Oro. El Mercado tiene <strong>precios compartidos</strong> entre los cuatro jugadores y una ficha por recurso. Después de cada compra, mové su ficha un espacio a la derecha; después de cada venta, un espacio a la izquierda. Pagá o cobrá el precio de la casilla <strong>antes de mover</strong> la ficha. En los extremos podés seguir comerciando sin moverla.</p>
+          <p>Desde el comienzo de la partida, sin construir un Mercado, podés usar la acción económica <strong>COMERCIAR</strong> para comprar o vender recursos (Comida, Madera o Piedra) a cambio de Oro. Cada unidad comprada o vendida debe respetar la capacidad de gasto del hexágono del que se retiran los recursos; los recursos comprados se colocan en un hexágono propio controlado y no pueden superar la capacidad disponible de ese hexágono. El Mercado tiene <strong>precios compartidos</strong> entre los cuatro jugadores y una ficha por recurso. Después de cada compra, mové su ficha un espacio a la derecha; después de cada venta, un espacio a la izquierda. Pagá o cobrá el precio de la casilla <strong>antes de mover</strong> la ficha. En los extremos podés seguir comerciando sin moverla.</p>
           <div class="table-wrap"><table><thead><tr><th>Recurso</th><th>Casilla 1 · Inicio</th><th>Casilla 2</th><th>Casilla 3</th><th>Casilla 4</th><th>Casilla 5</th></tr></thead><tbody>
             <tr><td><strong>🥩 Comida</strong></td><td>Compra 2 / Venta 1</td><td>3 / 1</td><td>4 / 2</td><td>5 / 3</td><td>6 / 4</td></tr>
             <tr><td><strong>🪵 Madera</strong></td><td>Compra 3 / Venta 1</td><td>4 / 2</td><td>5 / 3</td><td>6 / 4</td><td>7 / 5</td></tr>
@@ -392,11 +386,11 @@
         <section class="section action-section tech" id="tecnologicas">
           <h3>4.3. Acciones tecnológicas</h3>
           <div class="action-title"><h4>A. INVESTIGAR</h4><span class="type">Progreso</span></div>
-          <p>Elegí una tecnología disponible en tu Player Mat y pagá su costo utilizando recursos de tus <strong>hexágonos controlados</strong>. Los efectos se aplican según el texto de la tecnología. Algunas mejoras afectan a toda una clase de unidades o edificios.</p>
+          <p>Elegí una tecnología disponible en tu Player Mat y pagá su costo utilizando recursos de tus <strong>hexágonos controlados</strong>, respetando la capacidad de gasto individual de cada uno. Podés combinar recursos de varios hexágonos para completar el costo. Los efectos se aplican según el texto de la tecnología. Algunas mejoras afectan a toda una clase de unidades o edificios.</p>
           <p>Las tecnologías investigadas cuentan para el objetivo de 15 tecnologías. <strong>Avanzar de Edad no cuenta</strong> como tecnología investigada.</p>
 
           <div class="action-title"><h4>B. AVANZAR DE EDAD</h4><span class="type">Civilización</span></div>
-          <p>Pagá el costo indicado y cumplí los requisitos aplicables para desbloquear la siguiente Edad. El avance sigue el orden indicado; no es posible saltar Edades.</p>
+          <p>Pagá el costo indicado, respetando la capacidad de gasto de cada hexágono desde el que retires recursos, y cumplí los requisitos aplicables para desbloquear la siguiente Edad. Podés combinar recursos de varios hexágonos. El avance sigue el orden indicado; no es posible saltar Edades.</p>
           <div class="table-wrap"><table><thead><tr><th>Edad que alcanzás</th><th>Costo estándar de referencia</th></tr></thead><tbody>
             <tr><td><strong>II · Feudal</strong></td><td class="cost">🥩 4 · 🪵 2 · 🪨 1 · 🪙 1</td></tr>
             <tr><td><strong>III · Castillos</strong></td><td class="cost">🥩 6 · 🪵 4 · 🪨 2 · 🪙 2</td></tr>
@@ -404,7 +398,7 @@
           </tbody></table></div>
           <p>Los costos pueden cambiar por habilidades específicas de civilización. Alcanzar Imperial otorga una estrella y 10 puntos en Competitivo.</p>
 
-          <div class="action-title"><h4>C. MODIFICAR TERRENO</h4><span class="type">Una modificación</span></div><p>Para modificar un terreno debe haber un <strong>Aldeano propio en el hexágono que se modifica</strong>. El costo puede pagarse utilizando recursos ubicados en territorios controlados.</p>
+          <div class="action-title"><h4>C. MODIFICAR TERRENO</h4><span class="type">Una modificación</span></div><p>Para modificar un terreno debe haber un <strong>Aldeano propio en el hexágono que se modifica</strong>. El costo se paga utilizando recursos de territorios controlados y respetando la capacidad de gasto de cada hexágono.</p>
           <div class="terrain-grid">
             <div class="terrain"><span class="value">🪵 3 · 🥩 3 · 🪨 3</span><h4>Irrigar</h4><p>Transforma <strong>Desierto → Llanura</strong>. Solo puede realizarse si el Desierto está adyacente a <strong>Montaña o Agua</strong>.</p></div>
             <div class="terrain"><span class="value">🪵 5 · 🥩 5 · 🪨 5</span><h4>Drenar</h4><p>Requiere un hexágono de <strong>Agua adyacente a Desierto</strong> y un <strong>Aldeano propio en el Desierto</strong> que será drenado. El Agua pasa a Desierto y ese Desierto pasa a Llanura. Si hay varios Desiertos válidos, el jugador elige cuál, pero debe tener allí el Aldeano que realiza la modificación.</p></div>
@@ -417,13 +411,13 @@
         <section class="section action-section mil" id="militares">
           <h3>4.4. Acciones militares</h3>
           <div class="action-title"><h4>A. ENTRENAR</h4><span class="type">Unidades militares</span></div>
-          <p>Elegí una o más unidades militares habilitadas por tu civilización. Durante una misma acción ENTRENAR podés entrenar <strong>tantas unidades como puedas pagar</strong>, siempre que estén habilitadas por el edificio correspondiente y pagues los costos desde hexágonos que controles. Todas las unidades entrenadas aparecen allí, salvo excepciones expresas del Player Mat.</p>
+          <p>Elegí una o más unidades militares habilitadas por tu civilización. Durante una misma acción ENTRENAR podés entrenar tantas unidades como permitan tus recursos disponibles y la capacidad de gasto de los hexágonos desde los que pagues. Cada unidad debe cubrir su costo completo; podés combinar recursos de distintos hexágonos. Por ejemplo, si una Milicia cuesta 1 Comida y 1 Oro, para entrenar 3 Milicias necesitás capacidad y recursos para gastar 3 Comidas y 3 Oros. Todas las unidades entrenadas aparecen en el edificio correspondiente, salvo excepciones expresas del Player Mat.</p>
           <p>La producción militar terrestre se centraliza en el <strong>Cuartel</strong>, con excepciones como unidades habilitadas por Castillos u otras tecnologías. <strong>No existen Establos ni Galerías de Arquería como edificios independientes.</strong> Las unidades navales dependen del Puerto y de sus habilitaciones.</p>
 
           
 
           <div class="action-title"><h4>B. INSTRUIR</h4><span class="type">Poder de Pelea</span></div>
-          <div class="rule"><b>Costo: 🪙 1 → Ganancia: +1 Poder de Pelea</b>El Oro debe estar disponible en hexágonos que controles. Cada jugador puede acumular hasta <strong>16</strong> Poder de Pelea. En un combate puede apostar entre <strong>0 y 7</strong>, sin superar el disponible.</div>
+          <div class="rule"><b>Costo: 🪙 1 → Ganancia: +1 Poder de Pelea</b>El Oro debe estar disponible en hexágonos controlados y su gasto debe respetar la capacidad de cada uno. Cada jugador puede acumular hasta <strong>16</strong> Poder de Pelea. En un combate puede apostar entre <strong>0 y 7</strong>, sin superar el disponible.</div>
           <p>Mientras controles la Maravilla, <strong>INSTRUIR no cuesta Oro</strong>; sigue gastando tu acción Militar del turno.</p>
         </section>
       </section>
