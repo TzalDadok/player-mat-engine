@@ -101,7 +101,7 @@ window.PLAYER_MAT_CIVS.francos = {
     {age:"dark", building:"mill", type:"tech", title:"Doble Filo", cost:{food:1,gold:1,stone:1}, text:"Aldeanos trabajando en el bosque producen +1 madera."},
     {age:"feudal", building:"barracks", type:"unit", title:"Piquero", cost:{food:2,wood:1}},
     {age:"feudal", building:"barracks", type:"tech", title:"Hoplomachus", cost:{food:2,gold:1}, text:"El Piquero obtiene bonus contra Milicia."},
-    {age:"feudal", building:"tower", type:"tech", title:"Muralla", cost:{wood:2,stone:2}, text:"Fortificar puede pagarse con 2 piedra en lugar de madera."},
+    {age:"feudal", building:"tower", type:"tech", title:"Cantería", cost:{wood:2,stone:2}, text:"Al construir una Muralla, podés pagar 2 Piedras en lugar de 3 Maderas."},
     {age:"castles", building:"port", type:"unit", title:"Galera", cost:{wood:3,gold:1}},
     {age:"castles", building:"port", type:"tech", title:"Astillero", cost:{wood:3,gold:2}, text:"Barcos entrenados pueden salir en un hexágono de Agua adyacente al Puerto."},
     {age:"imperial", building:"port", type:"tech", title:"Desembarco", cost:{wood:3,food:2}, text:"Unidades siendo transportadas en barco pueden desembarcar en un hexágono adyacente ese mismo turno."},
