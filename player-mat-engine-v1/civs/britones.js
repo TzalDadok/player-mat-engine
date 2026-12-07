@@ -98,7 +98,7 @@ window.PLAYER_MAT_CIVS.britanicos = {
     {age:"feudal", building:"mill", type:"tech", title:"Pastoreo", cost:{food:1,wood:1}, text:"Al gastar Comida de un hexágono de Animales, obtenés 1 Comida adicional sin descontarla del alijo."},
     {age:"castles", building:"mill", type:"tech", title:"Ganadería Intensi.", cost:{food:3,wood:2,gold:2}, text:"Elegí un hexágono de Animales: sus recursos pasan a ser infinitos."},
     {age:"feudal", building:"port", type:"tech", title:"Redes de Carga", cost:{wood:4}, text:"Los Pesqueros permiten gastar también 1 recurso de un hexágono terrestre adyacente, siempre que esté controlado por los Britones."},
-    {age:"dark", building:"mill", type:"tech", title:"Doble Filo", cost:{food:1,gold:1,stone:1}, text:"Los edificios construidos en Bosques cuestan 1 Madera menos."},
+    {age:"dark", building:"tc", type:"tech", title:"Doble Filo", cost:{food:1,gold:1,stone:1}, text:"Los edificios construidos en Bosques cuestan 1 Madera menos."},
     {age:"feudal", building:"barracks", type:"unit", title:"Escaramuzador", cost:{food:2,wood:2}},
     {age:"feudal", building:"barracks", type:"tech", title:"Marcha Disciplinada", cost:{food:2,gold:1}, text:"Unidades de arquería entrenadas pueden salir en hexágono adyacente."},
     {age:"feudal", building:"tower", type:"tech", title:"Zona de Control", cost:{wood:2,stone:1}, text:"Las unidades enemigas que entren en un hexágono adyacente a tu Torre deben finalizar allí su movimiento."},
