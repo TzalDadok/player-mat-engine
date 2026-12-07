@@ -27,7 +27,7 @@ window.PLAYER_MAT_CIVS.vikingos = {
 ]}
     ],
     military: [
-      ["Demoler","Destruye una edificación enemiga. Requiere una unidad militar en el hexágono o en uno de los hexágonos que comparten su lado o vértice. Una por turno."],
+      ["Demoler","Destruye una edificación por turno."],
       ["Entrenar","Entrena unidades militares disponibles."],
       {name:"Instruir",cost:{gold:1},text:"Obtén +1 poder de pelea."}
     ]
