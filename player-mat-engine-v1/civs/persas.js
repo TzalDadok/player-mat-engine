@@ -38,7 +38,7 @@ window.PLAYER_MAT_CIVS.persas = {
   },
   unitReference: {
     units: [
-      {name:"Aldeano",force:0,range:0,move:1, moveUpgrade:1,forceUpgrade:1},
+      {name:"Aldeano",force:0,range:0,move:1,forceUpgrade:1},
       {name:"Milicia",force:2,range:0,move:1},
       {name:"Arquero",force:1,range:1,move:1},
       {name:"Piquero",force:1,range:0,move:1},
@@ -77,9 +77,9 @@ window.PLAYER_MAT_CIVS.persas = {
     {id:"imperial",roman:"IV",name:"EDAD IMPERIAL",image:"assets/ages/imperial.png",cost:{food:8,wood:6,stone:4,gold:5}}
   ],
   nodes: [
-    {age:"dark",building:"tc",type:"civil",title:"Aldeano",cost:{food:1}},
+    {age:"dark",building:"tc",type:"civil",title:"Aldeano",cost:{food:2}},
     {age:"dark",building:"mill",type:"building",title:"Granja",cost:{wood:2},text:"Produce 2 Comidas."},
-    {age:"dark",building:"mill",type:"tech",title:"Carretilla",cost:{wood:1,gold:1},text:"Los Aldeanos obtienen +1 Movimiento."},
+    {age:"dark",building:"mill",type:"tech",title:"Carretilla",cost:{wood:1,gold:1},text:"Cada Aldeano aporta +2 de capacidad de gasto en el hexágono que ocupa, en lugar de +1."},
     {age:"dark",building:"port",type:"civil",title:"Pesquero",cost:{wood:2}},
     {age:"dark",building:"port",type:"civil",title:"Barco de Transporte",stats:{move:2},cost:{wood:3},text:"Unidad capaz de transportar hasta 6 unidades."},
     {age:"dark",building:"barracks",type:"unit",title:"Milicia",cost:{food:1,gold:1}},
