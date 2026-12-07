@@ -81,7 +81,7 @@ window.PLAYER_MAT_CIVS.francos = {
     {id:"imperial", roman:"IV", name:"EDAD IMPERIAL", image:"assets/ages/imperial.png", cost:{food:8,wood:6,stone:4,gold:5}}
   ],
   nodes: [
-    {age:"feudal", building:"tc", type:"military-building", title:"Muralla", cost:{wood:3}, text:"Bloquea el movimiento por el lado donde se construye."},
+    {age:"feudal", building:"tower", type:"military-building", title:"Muralla", cost:{wood:3}, text:"Bloquea el movimiento por el lado donde se construye."},
     {age:"dark", building:"tc", type:"civil", title:"Aldeano", cost:{food:2}},
     {age:"dark", building:"mill", type:"building", title:"Granja", cost:{wood:2}, text:"Produce 2 Comidas."},
     {age:"dark", building:"port", type:"civil", title:"Pesquero", cost:{wood:2}},
