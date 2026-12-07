@@ -2041,18 +2041,6 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
   font-size:9px;
   line-height:1.12;
 }
-.sidebar .action.tech .terrain-action-label:before{
-  content:"⬆";
-  position:absolute;
-  left:1px;
-  top:50%;
-  width:18px;
-  text-align:center;
-  font-size:16px;
-  line-height:18px;
-  transform:translateY(-50%);
-  filter:grayscale(1) brightness(.25);
-}
 .sidebar .action.tech .terrain-action-group>.terrain-item{
   grid-column:2;
   display:flex;
