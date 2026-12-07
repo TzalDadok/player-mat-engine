@@ -21,7 +21,7 @@
 
   function renderActionRows(row){
     if (row && row.kind === 'terrain') {
-      return row.items.map((item,index)=>`<div class="action-row terrain-action-row"><b>${index===0?esc(row.label):''}</b><div class="terrain-item"><div class="terrain-top"><span class="terrain-name">${esc(item.name)}</span>${renderInlineCost(item.cost)}</div><div class="terrain-text">${esc(item.text)}</div></div></div>`).join('');
+      return `<div class="terrain-action-group" style="grid-row:span ${row.items.length}"><b class="terrain-action-label">${esc(row.label)}</b>${row.items.map(item=>`<div class="terrain-item"><div class="terrain-top"><span class="terrain-name">${esc(item.name)}</span>${renderInlineCost(item.cost)}</div><div class="terrain-text">${esc(item.text)}</div></div>`).join('')}</div>`;
     }
     if (row && row.name) {
       return `<div class="action-row"><b>${esc(row.name)}</b><span class="action-row-detail"><span>${esc(row.text)}</span>${renderInlineCost(row.cost)}</span></div>`;
