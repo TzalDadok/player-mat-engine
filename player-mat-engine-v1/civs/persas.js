@@ -79,6 +79,7 @@ window.PLAYER_MAT_CIVS.persas = {
   nodes: [
     {age:"feudal", building:"tower", type:"military-building", title:"Muralla", cost:{wood:3}, text:"Bloquea el movimiento por el lado donde se construye."},
     {age:"dark",building:"tc",type:"civil",title:"Aldeano",cost:{food:2}},
+    {age:"dark",building:"tc",type:"tech",title:"Doble Filo",cost:{food:1,stone:1},text:"Todos los edificios cuestan 1 Madera menos, sin importar dónde se construyan."},
     {age:"dark",building:"mill",type:"building",title:"Granja",cost:{wood:2},text:"Produce 2 Comidas."},
     {age:"dark",building:"mill",type:"tech",title:"Carretilla",cost:{wood:1,gold:1},text:"Cada Aldeano aporta +2 de capacidad de gasto en el hexágono que ocupa, en lugar de +1."},
     {age:"dark",building:"port",type:"civil",title:"Pesquero",cost:{wood:2}},
