@@ -1293,7 +1293,7 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
   align-items:stretch !important;
   justify-content:flex-start !important;
   gap:4px !important;
-  padding:3px !important;
+  padding:3px 4px !important;
   overflow:hidden !important;
 }
 .mat[data-civ="vikingos"] .tree .slot:has(> .node) > .node{
