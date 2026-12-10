@@ -2112,19 +2112,26 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
 }
 
 
-/* Vikingos / CU / Alta Edad Media: repartir la altura real entre Nado y Telar.
-   Se anula el min-height heredado de las tarjetas; la tipografía queda intacta. */
+/* Vikingos / CU / Alta Edad Media: Nado y Telar llenan el cuadrado
+   en dos filas iguales, conservando un margen interior prolijo.
+   La tipografía no se modifica. */
 .mat[data-civ="vikingos"] .slot[data-age="dark"][data-building="tc"]{
-  padding:2px 3px !important;
-  gap:2px !important;
+  display:grid !important;
+  grid-template-columns:minmax(0,1fr) !important;
+  grid-template-rows:repeat(2,minmax(0,1fr)) !important;
+  align-content:stretch !important;
+  padding:4px !important;
+  gap:4px !important;
 }
 .mat[data-civ="vikingos"] .slot[data-age="dark"][data-building="tc"] > .node{
-  flex:1 1 0 !important;
+  width:100% !important;
+  height:100% !important;
+  min-width:0 !important;
   min-height:0 !important;
-  height:auto !important;
-  padding:2px 3px !important;
+  margin:0 !important;
+  padding:4px !important;
   overflow:hidden !important;
 }
 .mat[data-civ="vikingos"] .slot[data-age="dark"][data-building="tc"] > .node .node-text{
-  margin-top:1px !important;
+  margin-top:2px !important;
 }
