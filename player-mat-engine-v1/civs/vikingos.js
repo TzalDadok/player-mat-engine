@@ -91,7 +91,7 @@ window.PLAYER_MAT_CIVS.vikingos = {
     {age:"feudal",building:"barracks",type:"tech",title:"Guerrero Vikingo",cost:{food:2,gold:1},text:"Cuando participan 2 o más Milicias Vikingas en un combate, obtenés +1 Fuerza total."},
 
     {age:"feudal",building:"other",type:"tech",title:"Desmantelar",cost:{wood:3,gold:3},text:"Como acción económica, podés retirar uno de tus edificios y recuperar 2 recursos de su coste."},
-    {age:"dark",building:"other",type:"building",title:"Granja",cost:{wood:2},text:"Puede construirse sobre Llanura. Fuente inagotable de Comida, con un gasto máximo de 1."},
+    {age:"dark",building:"other",type:"building",title:"Granja",cost:{wood:2},text:"Se construye sobre Llanura. Comida inagotable; gasto máximo: 1."},
     {age:"castles",building:"tc",type:"tech",title:"Carreta Mercante",cost:{wood:3,gold:2},text:"Al comprar recursos en el Mercado, pagás 1 Oro menos por recurso."},
     {age:"castles",building:"barracks",type:"unit",title:"Arquero",cost:{food:1,wood:2,gold:1}},
     {age:"castles",building:"barracks",type:"tech",title:"Hacha de Guerra",cost:{food:2,gold:2},text:"Las Milicias obtienen +1 Fuerza al atacar un hexágono que contenga un edificio enemigo."},
