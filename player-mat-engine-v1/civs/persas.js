@@ -77,7 +77,7 @@ window.PLAYER_MAT_CIVS.persas = {
     {id:"imperial",roman:"IV",name:"EDAD IMPERIAL",image:"assets/ages/imperial.png",cost:{food:8,wood:6,stone:4,gold:5}}
   ],
   nodes: [
-    {age:"feudal", building:"tower", type:"military-building", title:"Muralla", cost:{wood:3}, text:"Bloquea el movimiento por el lado donde se construye."},
+    {age:"feudal", building:"tower", type:"military-building", title:"Muralla", cost:{stone:3}, text:"Bloquea el movimiento por el lado donde se construye."},
     {age:"dark",building:"tc",type:"civil",title:"Aldeano",cost:{food:2}},
     {age:"dark",building:"mill",type:"building",title:"Granja",cost:{wood:2},text:"Se construye sobre Llanura. Comida inagotable; gasto máximo: 1."},
     {age:"dark",building:"mill",type:"tech",title:"Carretilla",cost:{wood:1,gold:1},text:"Cada aldeano aporta 2 de capacidad de gasto en el hexágono que ocupa."},
