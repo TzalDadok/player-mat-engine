@@ -2123,7 +2123,7 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
   grid-template-columns:minmax(0,1fr) !important;
   grid-template-rows:repeat(2,minmax(0,1fr)) !important;
   align-content:stretch !important;
-  padding:4px 4px 16px !important;
+  padding:4px 4px 40px !important;
   gap:4px !important;
   overflow:hidden !important;
 }
