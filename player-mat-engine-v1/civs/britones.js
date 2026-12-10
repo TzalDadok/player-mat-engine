@@ -82,7 +82,7 @@ window.PLAYER_MAT_CIVS.britanicos = {
     {id:"imperial", roman:"IV", name:"EDAD IMPERIAL", image:"assets/ages/imperial.png", cost:{food:8,wood:6,stone:4,gold:5}}
   ],
   nodes: [
-    {age:"dark", building:"tower", type:"military-building", title:"Muralla", cost:{wood:3}, text:"Bloquea el movimiento por el lado donde se construye."},
+    {age:"dark", building:"tower", type:"military-building", title:"Muralla", cost:{stone:3}, text:"Bloquea el movimiento por el lado donde se construye."},
     {age:"dark", building:"tc", type:"civil", title:"Aldeano", cost:{food:2}},
     {age:"dark", building:"mill", type:"civil", title:"Aldeano", cost:{food:2}},
     {age:"dark", building:"mill", type:"building", title:"Granja", cost:{wood:2}, text:"Se construye sobre Llanura. Comida inagotable; gasto máximo: 1."},
