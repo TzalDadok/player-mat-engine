@@ -2082,3 +2082,16 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
   transform:translateY(-50%);
   filter:grayscale(1) brightness(.25);
 }
+
+
+/* Impresión A3 de dos mats seleccionados: apilados y reducidos juntos al 92%. */
+@media print{
+  body.print-1v1-mode .print-1v1-row.two-mats>.mat{
+    left:2.6cm;
+    top:.498cm;
+    transform:scale(.92);
+  }
+  body.print-1v1-mode .print-1v1-row.two-mats>.mat:nth-child(2){
+    top:14.85cm;
+  }
+}
