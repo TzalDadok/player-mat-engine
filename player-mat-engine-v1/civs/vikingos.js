@@ -85,7 +85,7 @@ window.PLAYER_MAT_CIVS.vikingos = {
 
     {age:"feudal",building:"tc",type:"tech",title:"Saqueos",cost:{food:2,gold:1},text:"Los Aldeanos Vikingos pueden gastar recursos de un hexágono adyacente controlado por un enemigo."},
     {age:"feudal",building:"mill",type:"civil",title:"Aldeano",cost:{food:2}},
-    {age:"feudal",building:"mill",type:"tech",title:"Carretilla",cost:{wood:1,gold:1},text:"Cada Aldeano aporta +2 de capacidad de gasto en el hexágono que ocupa, en lugar de +1."},
+    {age:"feudal",building:"mill",type:"tech",title:"Carretilla",cost:{wood:1,gold:1},text:"Cada aldeano aporta 2 de capacidad de gasto en el hexágono que ocupa."},
     {age:"castles",building:"tc",type:"tech",title:"Maestros Artesanos",cost:{food:3,gold:4},text:"Al construir, podés sustituir el pago de 1 piedra por 2 maderas."},
     {age:"dark",building:"port",type:"tech",title:"Drakkar",cost:{wood:2,gold:2},text:"La Galera puede transportar hasta 6 unidades."},
     {age:"feudal",building:"barracks",type:"tech",title:"Guerrero Vikingo",cost:{food:2,gold:1},text:"Cuando participan 2 o más Milicias Vikingas en un combate, obtenés +1 Fuerza total."},
