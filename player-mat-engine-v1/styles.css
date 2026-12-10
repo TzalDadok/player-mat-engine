@@ -1959,6 +1959,9 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
 .age-action-count:first-child b{
   filter:grayscale(1) brightness(0) invert(1);
 }
+.age-action-count:nth-child(3) b{
+  filter:grayscale(1) brightness(0) invert(1);
+}
 
 
 /* Distribución equilibrada según la cantidad de contenido de cada bloque.
