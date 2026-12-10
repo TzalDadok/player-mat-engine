@@ -81,7 +81,7 @@ window.PLAYER_MAT_CIVS.francos = {
     {id:"imperial", roman:"IV", name:"EDAD IMPERIAL", image:"assets/ages/imperial.png", cost:{food:8,wood:6,stone:4,gold:5}}
   ],
   nodes: [
-    {age:"feudal", building:"tower", type:"military-building", title:"Muralla", cost:{wood:3}, text:"Bloquea el movimiento por el lado donde se construye."},
+    {age:"feudal", building:"tower", type:"military-building", title:"Muralla", cost:{stone:3}, text:"Bloquea el movimiento por el lado donde se construye."},
     {age:"dark", building:"tc", type:"civil", title:"Aldeano", cost:{food:2}},
     {age:"dark", building:"mill", type:"building", title:"Granja", cost:{wood:2}, text:"Se construye sobre Llanura. Comida inagotable; gasto máximo: 1."},
     {age:"dark", building:"port", type:"civil", title:"Pesquero", cost:{wood:2}},
@@ -100,7 +100,7 @@ window.PLAYER_MAT_CIVS.francos = {
     {age:"dark", building:"tc", type:"tech", title:"Doble Filo", cost:{food:1,stone:1}, text:"Todos los edificios cuestan 1 Madera menos, sin importar dónde se construyan."},
     {age:"feudal", building:"barracks", type:"unit", title:"Piquero", cost:{food:2,wood:1}},
     {age:"feudal", building:"barracks", type:"tech", title:"Hoplomachus", cost:{food:2,gold:1}, text:"El Piquero obtiene bonus contra Milicia."},
-    {age:"feudal", building:"tower", type:"tech", title:"Cantería", cost:{wood:2,stone:2}, text:"Al construir una Muralla, podés pagar 2 Piedras en lugar de 3 Maderas."},
+    {age:"feudal", building:"tower", type:"tech", title:"Cantería", cost:{wood:2,stone:2}, text:"Al construir una Muralla, podés pagar 1 Piedra menos."},
     {age:"castles", building:"port", type:"unit", title:"Galera", cost:{wood:3,gold:1}},
     {age:"castles", building:"port", type:"tech", title:"Astillero", cost:{wood:3,gold:2}, text:"Barcos entrenados pueden salir en un hexágono de Agua adyacente al Puerto."},
     {age:"imperial", building:"port", type:"tech", title:"Desembarco", cost:{wood:3,food:2}, text:"Unidades siendo transportadas en barco pueden desembarcar en un hexágono adyacente ese mismo turno."},
