@@ -85,7 +85,7 @@ window.PLAYER_MAT_CIVS.britanicos = {
     {age:"dark", building:"tower", type:"military-building", title:"Muralla", cost:{wood:3}, text:"Bloquea el movimiento por el lado donde se construye."},
     {age:"dark", building:"tc", type:"civil", title:"Aldeano", cost:{food:2}},
     {age:"dark", building:"mill", type:"civil", title:"Aldeano", cost:{food:2}},
-    {age:"dark", building:"mill", type:"building", title:"Granja", cost:{wood:2}, text:"Puede construirse sobre Llanura. Fuente inagotable de Comida, con un gasto máximo de 1."},
+    {age:"dark", building:"mill", type:"building", title:"Granja", cost:{wood:2}, text:"Se construye sobre Llanura. Comida inagotable; gasto máximo: 1."},
     {age:"dark", building:"port", type:"civil", title:"Pesquero", cost:{wood:2}},
     {age:"dark", building:"port", type:"civil", title:"Barco de Transporte", stats:{move:2}, cost:{wood:3}, text:"Unidad capaz de transportar hasta 6 unidades."},
     {age:"dark", building:"barracks", type:"unit", title:"Milicia", cost:{food:1,gold:1}},
