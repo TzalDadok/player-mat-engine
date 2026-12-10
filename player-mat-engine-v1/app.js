@@ -184,12 +184,17 @@
     if(!clones.length) return;
 
     sheet.innerHTML='';
-    clones.forEach(clone=>{
+    if(clones.length===2){
+      const row=document.createElement('div');
+      row.className='print-1v1-row two-mats';
+      clones.forEach(clone=>row.appendChild(clone));
+      sheet.appendChild(row);
+    }else{
       const row=document.createElement('div');
       row.className='print-1v1-row';
-      row.appendChild(clone);
+      row.appendChild(clones[0]);
       sheet.appendChild(row);
-    });
+    }
 
     const pageStyle=document.createElement('style');
     pageStyle.id='a3PrintPageStyle';
