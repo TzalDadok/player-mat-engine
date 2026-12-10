@@ -74,11 +74,13 @@ window.PLAYER_MAT_CIVS.vikingos = {
   ],
   nodes: [
     {age:"dark",building:"tc",type:"civil",title:"Aldeano",cost:{food:2}},
+    {age:"dark",building:"tc",type:"tech",title:"Nado",cost:{food:2,wood:1},text:"Tus aldeanos pueden entrar en hexágonos de agua y hacer uso de ellos."},
     {age:"dark",building:"tc",type:"tech",title:"Telar",cost:{food:1,wood:1},text:"Tus aldeanos adquieren +1 Fuerza. Ahora pueden entrar a la batalla."},
     {age:"dark",building:"other",type:"tech",title:"Asent. Vikingo",cost:{food:1,wood:2},text:"Al tomar un hexágono con granjas enemigas sin defensa militar, estas pasan a tu posesión en lugar de destruirse."},
     {age:"dark",building:"mill",type:"tech",title:"Recolección",cost:{food:1,wood:2},text:"Al gastar Comida de un hexágono de Frutos, obtenés 1 Comida adicional sin descontarla del alijo."},
     {age:"dark",building:"mill",type:"tech",title:"Doble Filo",cost:{food:1,stone:1},text:"Todos los edificios cuestan 1 Madera menos, sin importar dónde se construyan."},
     {age:"dark",building:"port",type:"civil",title:"Pesquero",cost:{wood:2}},
+    {age:"feudal",building:"port",type:"tech",title:"Astrolabio",cost:{wood:2,gold:2},text:"Navega sin respetar las corrientes marinas."},
     {age:"feudal",building:"port",type:"tech",title:"Navegación Comercial",cost:{wood:2,gold:1},text:"Al gastar Comida de un hexágono de Agua, podés gastar 1 Oro adicional."},
     {age:"dark",building:"port",type:"unit",title:"Galera",cost:{wood:3,gold:1}},
     {age:"dark",building:"barracks",type:"unit",title:"Milicia",cost:{food:1,gold:1}},
