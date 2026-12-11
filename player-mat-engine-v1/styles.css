@@ -2098,3 +2098,30 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
     top:14.85cm;
   }
 }
+
+/* Vikingos · CU / Alta Edad Media: Aldeano compacto y Telar con el espacio restante. */
+.mat[data-civ="vikingos"] .tree .slot[data-age="dark"][data-building="tc"]{
+  display:grid !important;
+  grid-template-columns:minmax(0,1fr) !important;
+  grid-template-rows:22px minmax(0,1fr) !important;
+  align-content:stretch !important;
+  gap:4px !important;
+  padding:3px 4px !important;
+  overflow:hidden !important;
+}
+.mat[data-civ="vikingos"] .tree .slot[data-age="dark"][data-building="tc"]>.node:first-child{
+  width:100% !important;
+  height:22px !important;
+  min-height:22px !important;
+  max-height:22px !important;
+  padding:3px 5px !important;
+  overflow:hidden !important;
+}
+.mat[data-civ="vikingos"] .tree .slot[data-age="dark"][data-building="tc"]>.node:nth-child(2){
+  width:100% !important;
+  height:100% !important;
+  min-height:0 !important;
+  max-height:none !important;
+  padding:4px 5px !important;
+  overflow:visible !important;
+}
