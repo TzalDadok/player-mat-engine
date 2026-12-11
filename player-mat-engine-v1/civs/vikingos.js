@@ -76,7 +76,7 @@ window.PLAYER_MAT_CIVS.vikingos = {
     {age:"dark",building:"tc",type:"civil",title:"Aldeano",cost:{food:2}},
     {age:"dark",building:"tc",type:"tech",title:"Nado",cost:{food:2,wood:1},text:"Tus aldeanos pueden entrar en hexágonos de agua y hacer uso de ellos."},
     {age:"dark",building:"tc",type:"tech",title:"Telar",cost:{food:1,wood:1},text:"Tus aldeanos adquieren +1 Fuerza. Ahora pueden entrar a la batalla."},
-    {age:"dark",building:"other",type:"tech",title:"Exploración Exhaustiva",cost:{food:2,wood:2,gold:1},text:"Permite elegir dos resoluciones en las cartas de Encuentro."},
+    {age:"dark",building:"other",type:"tech",title:"Exp. Exhaustiva",cost:{food:2,wood:2,gold:1},text:"Permite elegir dos resoluciones en las cartas de Encuentro."},
     {age:"feudal",building:"tc",type:"tech",title:"Asent. Vikingo",cost:{food:1,wood:2},text:"Al tomar un hexágono con granjas enemigas sin defensa militar, estas pasan a tu posesión en lugar de destruirse."},
     {age:"dark",building:"mill",type:"tech",title:"Recolección",cost:{food:1,wood:2},text:"Al gastar Comida de un hexágono de Frutos, obtenés 1 Comida adicional sin descontarla del alijo."},
     {age:"dark",building:"mill",type:"tech",title:"Doble Filo",cost:{food:1,stone:1},text:"Todos los edificios cuestan 1 Madera menos, sin importar dónde se construyan."},
@@ -86,7 +86,7 @@ window.PLAYER_MAT_CIVS.vikingos = {
     {age:"dark",building:"port",type:"unit",title:"Galera",cost:{wood:3,gold:1}},
     {age:"dark",building:"barracks",type:"unit",title:"Milicia",cost:{food:1,gold:1}},
 
-    {age:"feudal",building:"tc",type:"tech",title:"Saqueos",cost:{food:2,gold:1},text:"Los Aldeanos Vikingos pueden gastar recursos de un hexágono adyacente controlado por un enemigo."},
+    {age:"castles",building:"mill",type:"tech",title:"Saqueos",cost:{food:2,gold:1},text:"Los Aldeanos Vikingos pueden gastar recursos de un hexágono adyacente controlado por un enemigo."},
     {age:"feudal",building:"mill",type:"civil",title:"Aldeano",cost:{food:2}},
     {age:"feudal",building:"mill",type:"tech",title:"Carretilla",cost:{wood:1,gold:1},text:"Cada aldeano aporta 2 de capacidad de gasto en el hexágono que ocupa."},
     {age:"castles",building:"tc",type:"tech",title:"Maestros Artesanos",cost:{food:3,gold:4},text:"Al construir, podés sustituir el pago de 1 piedra por 2 maderas."},
