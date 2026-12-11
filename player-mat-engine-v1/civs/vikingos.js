@@ -76,7 +76,8 @@ window.PLAYER_MAT_CIVS.vikingos = {
     {age:"dark",building:"tc",type:"civil",title:"Aldeano",cost:{food:2}},
     {age:"dark",building:"tc",type:"tech",title:"Nado",cost:{food:2,wood:1},text:"Tus aldeanos pueden entrar en hexágonos de agua y hacer uso de ellos."},
     {age:"dark",building:"tc",type:"tech",title:"Telar",cost:{food:1,wood:1},text:"Tus aldeanos adquieren +1 Fuerza. Ahora pueden entrar a la batalla."},
-    {age:"dark",building:"other",type:"tech",title:"Asent. Vikingo",cost:{food:1,wood:2},text:"Al tomar un hexágono con granjas enemigas sin defensa militar, estas pasan a tu posesión en lugar de destruirse."},
+    {age:"dark",building:"other",type:"tech",title:"Exploración Exhaustiva",cost:{food:2,wood:2,gold:1},text:"Permite elegir dos resoluciones en las cartas de Encuentro."},
+    {age:"feudal",building:"tc",type:"tech",title:"Asent. Vikingo",cost:{food:1,wood:2},text:"Al tomar un hexágono con granjas enemigas sin defensa militar, estas pasan a tu posesión en lugar de destruirse."},
     {age:"dark",building:"mill",type:"tech",title:"Recolección",cost:{food:1,wood:2},text:"Al gastar Comida de un hexágono de Frutos, obtenés 1 Comida adicional sin descontarla del alijo."},
     {age:"dark",building:"mill",type:"tech",title:"Doble Filo",cost:{food:1,stone:1},text:"Todos los edificios cuestan 1 Madera menos, sin importar dónde se construyan."},
     {age:"dark",building:"port",type:"civil",title:"Pesquero",cost:{wood:2}},
@@ -90,10 +91,9 @@ window.PLAYER_MAT_CIVS.vikingos = {
     {age:"feudal",building:"mill",type:"tech",title:"Carretilla",cost:{wood:1,gold:1},text:"Cada aldeano aporta 2 de capacidad de gasto en el hexágono que ocupa."},
     {age:"castles",building:"tc",type:"tech",title:"Maestros Artesanos",cost:{food:3,gold:4},text:"Al construir, podés sustituir el pago de 1 piedra por 2 maderas."},
     {age:"dark",building:"port",type:"tech",title:"Drakkar",cost:{wood:2,gold:2},text:"La Galera puede transportar hasta 6 unidades."},
-    {age:"feudal",building:"barracks",type:"tech",title:"Guerrero Vikingo",cost:{food:2,gold:1},text:"Cuando participan 2 o más Milicias Vikingas en un combate, obtenés +1 Fuerza total."},
+    {age:"dark",building:"barracks",type:"tech",title:"Guerrero Vikingo",cost:{food:2,gold:1},text:"Cuando participan 2 o más Milicias Vikingas en un combate, obtenés +1 Fuerza total."},
 
     {age:"feudal",building:"other",type:"tech",title:"Desmantelar",cost:{wood:3,gold:3},text:"Como acción económica, podés retirar uno de tus edificios y recuperar 2 recursos de su coste."},
-    {age:"dark",building:"other",type:"building",title:"Granja",cost:{wood:2},text:"Se construye sobre Llanura. Comida inagotable; gasto máximo: 1."},
     {age:"castles",building:"tc",type:"tech",title:"Carreta Mercante",cost:{wood:3,gold:2},text:"Al comprar recursos en el Mercado, pagás 1 Oro menos por recurso."},
     {age:"castles",building:"barracks",type:"unit",title:"Arquero",cost:{food:1,wood:2,gold:1}},
     {age:"castles",building:"barracks",type:"tech",title:"Hacha de Guerra",cost:{food:2,gold:2},text:"Las Milicias obtienen +1 Fuerza al atacar un hexágono que contenga un edificio enemigo."},
@@ -108,6 +108,6 @@ window.PLAYER_MAT_CIVS.vikingos = {
     {age:"imperial",building:"barracks",type:"tech",title:"Jefes Guerreros",cost:{food:3,gold:3},text:"Si ganás un combate, recuperás 1 Poder Militar apostado."},
     {age:"imperial",building:"barracks",type:"tech",title:"Berserkergang",cost:{food:4,gold:3},text:"Cuando atacás con 3 o más Milicias, obtenés +1 al máximo de Poder Militar que podés apostar."},
     {age:"imperial",building:"other",type:"tech",title:"Jarl Saloon",cost:{wood:3,stone:2,gold:3},text:"Puedes entrenar 3 milicias al costo de 2."},
-    {age:"castles",building:"mill",type:"military-building",title:"Asedio",cost:{wood:4,stone:2,gold:2},text:"Construí maquinaria que da bonus contra unidades y edificios. Unidades disponibles: Escorpión y Onagro. Requiere una unidad a pie para trasladarla y un Aldeano para operarla."}
+    {age:"feudal",building:"barracks",type:"military-building",title:"Asedio",cost:{wood:4,stone:2,gold:2},text:"Construí maquinaria que da bonus contra unidades y edificios. Unidades disponibles: Escorpión y Onagro. Requiere una unidad a pie para trasladarla y un Aldeano para operarla."}
   ]
 };
