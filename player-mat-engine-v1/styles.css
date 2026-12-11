@@ -2099,12 +2099,12 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
   }
 }
 
-/* Vikingos · CU / Alta Edad Media: Aldeano compacto y Telar con el espacio restante. */
+/* Vikingos · CU / Alta Edad Media: Telar a altura natural, sin estirar la casilla. */
 .mat[data-civ="vikingos"] .tree .slot[data-age="dark"][data-building="tc"]{
   display:grid !important;
   grid-template-columns:minmax(0,1fr) !important;
-  grid-template-rows:22px minmax(0,1fr) !important;
-  align-content:stretch !important;
+  grid-template-rows:22px max-content !important;
+  align-content:start !important;
   gap:4px !important;
   padding:3px 4px !important;
   overflow:hidden !important;
@@ -2119,7 +2119,7 @@ html,body{margin:0;min-height:100%;background:#202020;color:var(--ink);font-fami
 }
 .mat[data-civ="vikingos"] .tree .slot[data-age="dark"][data-building="tc"]>.node:nth-child(2){
   width:100% !important;
-  height:100% !important;
+  height:auto !important;
   min-height:0 !important;
   max-height:none !important;
   padding:4px 5px !important;
