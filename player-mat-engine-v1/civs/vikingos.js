@@ -74,7 +74,7 @@ window.PLAYER_MAT_CIVS.vikingos = {
   ],
   nodes: [
     {age:"dark",building:"tc",type:"civil",title:"Aldeano",cost:{food:2}},
-    {age:"dark",building:"tc",type:"tech",title:"Nado",cost:{food:2,wood:1},text:"Tus aldeanos pueden entrar en hexágonos de agua y hacer uso de ellos."},
+    {age:"dark",building:"other",type:"tech",title:"Nado",cost:{food:2,wood:1},text:"Tus aldeanos pueden entrar en hexágonos de agua y hacer uso de ellos."},
     {age:"dark",building:"tc",type:"tech",title:"Telar",cost:{food:1,wood:1},text:"Tus aldeanos adquieren +1 Fuerza. Ahora pueden entrar a la batalla."},
     {age:"dark",building:"other",type:"tech",title:"Exp. Exhaustiva",cost:{food:2,wood:2,gold:1},text:"Permite elegir dos resoluciones en las cartas de Encuentro."},
     {age:"feudal",building:"tc",type:"tech",title:"Asent. Vikingo",cost:{food:1,wood:2},text:"Al tomar un hexágono con granjas enemigas sin defensa militar, estas pasan a tu posesión en lugar de destruirse."},
@@ -85,20 +85,17 @@ window.PLAYER_MAT_CIVS.vikingos = {
     {age:"feudal",building:"port",type:"tech",title:"Navegación Comercial",cost:{wood:2,gold:1},text:"Al gastar Comida de un hexágono de Agua, podés gastar 1 Oro adicional."},
     {age:"dark",building:"port",type:"unit",title:"Galera",cost:{wood:3,gold:1}},
     {age:"dark",building:"barracks",type:"unit",title:"Milicia",cost:{food:1,gold:1}},
-
     {age:"castles",building:"mill",type:"tech",title:"Saqueos",cost:{food:2,gold:1},text:"Los Aldeanos Vikingos pueden gastar recursos de un hexágono adyacente controlado por un enemigo."},
     {age:"feudal",building:"mill",type:"civil",title:"Aldeano",cost:{food:2}},
     {age:"feudal",building:"mill",type:"tech",title:"Carretilla",cost:{wood:1,gold:1},text:"Cada aldeano aporta 2 de capacidad de gasto en el hexágono que ocupa."},
     {age:"castles",building:"tc",type:"tech",title:"Maestros Artesanos",cost:{food:3,gold:4},text:"Al construir, podés sustituir el pago de 1 piedra por 2 maderas."},
     {age:"dark",building:"port",type:"tech",title:"Drakkar",cost:{wood:2,gold:2},text:"La Galera puede transportar hasta 6 unidades."},
     {age:"dark",building:"barracks",type:"tech",title:"Guerrero Vikingo",cost:{food:2,gold:1},text:"Cuando participan 2 o más Milicias Vikingas en un combate, obtenés +1 Fuerza total."},
-
     {age:"feudal",building:"other",type:"tech",title:"Desmantelar",cost:{wood:3,gold:3},text:"Como acción económica, podés retirar uno de tus edificios y recuperar 2 recursos de su coste."},
     {age:"castles",building:"tc",type:"tech",title:"Carreta Mercante",cost:{wood:3,gold:2},text:"Al comprar recursos en el Mercado, pagás 1 Oro menos por recurso."},
     {age:"castles",building:"barracks",type:"unit",title:"Arquero",cost:{food:1,wood:2,gold:1}},
     {age:"castles",building:"barracks",type:"tech",title:"Hacha de Guerra",cost:{food:2,gold:2},text:"Las Milicias obtienen +1 Fuerza al atacar un hexágono que contenga un edificio enemigo."},
     {age:"castles",building:"other",type:"military-building",title:"Castillo",cost:{stone:4,gold:2},text:"Esta construcción agrega +1 de Fuerza a cualquier batalla que se dé a un hexágono de distancia. Unidad disponible: Milicia."},
-
     {age:"imperial",building:"tc",type:"military-building",title:"Monasterio",cost:{wood:3,stone:2},text:"Construcción necesaria para guardar reliquias. Unidad disponible: Misionero."},
     {age:"imperial",building:"tc",type:"tech",title:"Administración Real",cost:{food:4,gold:3},text:"Tus construcciones no tienen costo."},
     {age:"imperial",building:"mill",type:"tech",title:"Colonos del Norte",cost:{wood:3,gold:3},text:"Podés mover una Granja propia a otro hexágono de Llanura o Desierto junto con el Aldeano que la ocupa."},
